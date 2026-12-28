@@ -1,0 +1,6 @@
+# Tested with Python 3.13, NumPy 2.5.3, SciPy 1.18.1, pandas 3.0.5, Matplotlib 3.11.2
+numpy>=1.26
+scipy>=1.11
+pandas>=2.0
+matplotlib>=3.8
+networkx>=3.0      # earlier_simulator/optimality_gap only

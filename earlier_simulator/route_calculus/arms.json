@@ -1,0 +1,200 @@
+[
+ {
+  "tag": "reference",
+  "arm": "proposed",
+  "seeds": [
+   11000,
+   11029
+  ],
+  "cfg": {},
+  "log": false
+ },
+ {
+  "tag": "pilots_per_attempt",
+  "arm": "proposed",
+  "seeds": [
+   11000,
+   11029
+  ],
+  "cfg": {
+   "pilot_actual": true
+  },
+  "log": false
+ },
+ {
+  "tag": "sign_test_without_kernel",
+  "arm": "proposed",
+  "seeds": [
+   11000,
+   11029
+  ],
+  "cfg": {
+   "assoc_kernel": "diag"
+  },
+  "log": false
+ },
+ {
+  "tag": "exact_criterion_log",
+  "arm": "proposed",
+  "seeds": [
+   11000,
+   11029
+  ],
+  "cfg": {
+   "log_exact": true
+  },
+  "log": true
+ },
+ {
+  "tag": "hunter_R0.7",
+  "arm": "proposed",
+  "seeds": [
+   11000,
+   11029
+  ],
+  "cfg": {
+   "Rmin": 0.7,
+   "cert_hunter": true
+  },
+  "log": false
+ },
+ {
+  "tag": "hunter_R0.9",
+  "arm": "proposed",
+  "seeds": [
+   11000,
+   11029
+  ],
+  "cfg": {
+   "Rmin": 0.9,
+   "cert_hunter": true
+  },
+  "log": false
+ },
+ {
+  "tag": "hunter_R0.95",
+  "arm": "proposed",
+  "seeds": [
+   11000,
+   11029
+  ],
+  "cfg": {
+   "Rmin": 0.95,
+   "cert_hunter": true
+  },
+  "log": false
+ },
+ {
+  "tag": "hunter_R0.99",
+  "arm": "proposed",
+  "seeds": [
+   11000,
+   11029
+  ],
+  "cfg": {
+   "Rmin": 0.99,
+   "cert_hunter": true
+  },
+  "log": false
+ },
+ {
+  "tag": "exact_R0.7",
+  "arm": "proposed",
+  "seeds": [
+   11000,
+   11029
+  ],
+  "cfg": {
+   "Rmin": 0.7,
+   "cert_exact": true
+  },
+  "log": false
+ },
+ {
+  "tag": "exact_R0.9",
+  "arm": "proposed",
+  "seeds": [
+   11000,
+   11029
+  ],
+  "cfg": {
+   "Rmin": 0.9,
+   "cert_exact": true
+  },
+  "log": false
+ },
+ {
+  "tag": "exact_R0.95",
+  "arm": "proposed",
+  "seeds": [
+   11000,
+   11029
+  ],
+  "cfg": {
+   "Rmin": 0.95,
+   "cert_exact": true
+  },
+  "log": false
+ },
+ {
+  "tag": "exact_R0.99",
+  "arm": "proposed",
+  "seeds": [
+   11000,
+   11029
+  ],
+  "cfg": {
+   "Rmin": 0.99,
+   "cert_exact": true
+  },
+  "log": false
+ },
+ {
+  "tag": "reference_R0.99",
+  "arm": "proposed",
+  "seeds": [
+   11000,
+   11029
+  ],
+  "cfg": {
+   "Rmin": 0.99
+  },
+  "log": false
+ },
+ {
+  "tag": "spread0.55",
+  "arm": "proposed",
+  "seeds": [
+   11000,
+   11029
+  ],
+  "cfg": {
+   "sd_scale": 0.55
+  },
+  "log": false
+ },
+ {
+  "tag": "spread0.75",
+  "arm": "proposed",
+  "seeds": [
+   11000,
+   11029
+  ],
+  "cfg": {
+   "sd_scale": 0.75
+  },
+  "log": false
+ },
+ {
+  "tag": "heldout_innovations",
+  "arm": "proposed",
+  "seeds": [
+   12000,
+   12009
+  ],
+  "cfg": {
+   "log_innov": true
+  },
+  "log": false
+ }
+]

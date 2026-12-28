@@ -1,0 +1,721 @@
+id,seed,truth,x,y,h_m,text
+0,11000,obstructed,144.04580131832319,240.46122212111456,129.89199317020748,"Heads up: scaffold tower about 50 m northwest of the depot, about 130 metres high."
+1,11000,obstructed,1207.1946346185114,1044.8715113402372,136.98650508081744,"A tower crane has gone up about 400 m south-southwest of the water tower, standing 137 metres."
+2,11000,obstructed,1288.113002135521,251.43716887486,122.09457381277134,Crews erected a scaffold tower about 100 m west-northwest of the pumping station this morning; it is 400 ft tall.
+3,11000,obstructed,214.0458337236513,285.77941609855804,167.94546298916012,"New crane reported about 100 m north of the depot, height 550 ft."
+4,11000,obstructed,1205.1931340930175,797.7568209696076,137.43069404887513,"A building frame has gone up about 350 m west of the east yard, standing 46 storeys."
+5,11000,obstructed,705.8447079433266,1351.7849621781527,145.7500969177641,"Heads up: scaffold tower about 200 m south-southwest of the north gate, about 480 ft high."
+6,11000,obstructed,600.5984694155833,1416.4290315236808,156.38659062869763,"There is now a tower crane about 250 m southwest of the north gate, roughly 52 storeys above the ground."
+7,11000,obstructed,1221.208325797592,590.0769342329204,124.28151354821875,"There is now a tower crane about 400 m west-southwest of the east yard, roughly 410 ft above the ground."
+8,11000,obstructed,568.6603241204857,1317.025057309484,133.5615196049911,"A crane has gone up about 350 m southwest of the north gate, standing 440 ft."
+9,11000,obstructed,923.2766089789164,1197.1644667727703,151.1161601931798,"Heads up: building frame about 350 m south-southeast of the north gate, about 500 ft high."
+10,11000,obstructed,471.8591402506879,68.73620541058649,129.28817142169387,"There is now a crane about 300 m east-southeast of the depot, roughly 129 metres above the ground."
+11,11000,obstructed,237.7713814451223,789.6180119633212,131.4469408380807,Crews erected a crane about 200 m east of the west yard this morning; it is 44 storeys tall.
+12,11000,none,195.24029367613113,62.0428714552709,0,"A small scaffold tower was put up about 150 m south of the depot, only 25 metres tall."
+13,11000,none,695.7705972232598,1527.7906731097642,0,Obstruction light out of service on the tower crane about 100 m west-southwest of the north gate.
+14,11000,none,1530.7881542435662,1269.4057179446634,0,Temporary event: crowd expected about 200 m southeast of the water tower; no structures involved.
+15,11000,none,675.9780692617586,848.7900695598366,0,"New building frame about 150 m west-northwest of Central Square, height 77 metres."
+16,11000,none,1029.4768296271664,1359.0060546065965,0,The warning light on the chimney stack about 300 m southeast of the north gate has failed.
+17,11000,none,680.1448637439698,1407.4922086632678,0,Temporary event: crowd expected about 200 m southwest of the north gate; no structures involved.
+18,11000,none,974.4484277390079,904.5143264184169,0,"New lattice mast about 200 m east-northeast of Central Square, height 23 storeys."
+19,11000,none,400.99816647223713,845.3574199789974,0,Obstruction light out of service on the chimney stack about 350 m east of the west yard.
+20,11000,none,318.80571404356226,1572.9666757240577,0,Temporary event: crowd expected about 200 m northeast of the hangar; no structures involved.
+21,11000,none,494.62963505154516,11.86826318003078,0,"A small tower crane was put up about 300 m west of the south gate, only 21 storeys tall."
+22,11000,none,688.0830112299861,1582.7852484103062,0,The warning light on the tower crane about 100 m west-northwest of the north gate has failed.
+23,11000,none,1443.6629976020288,134.15327759586705,0,GNSS interference reported about 100 m south-southeast of the pumping station.
+24,11001,obstructed,824.0094764245017,1283.0191389239983,151.27380806449554,"New scaffold tower reported about 250 m south of the north gate, height 151 metres."
+25,11001,obstructed,545.3747796330015,790.0923485572491,116.578818152723,Crews erected a tower crane about 250 m west of Central Square this morning; it is 380 ft tall.
+26,11001,obstructed,916.1024825453158,554.7997478380536,158.87468913035912,"A building frame has gone up about 250 m south-southeast of Central Square, standing 159 metres."
+27,11001,obstructed,49.75208126423549,537.164935292291,164.6576908864622,"Heads up: tower crane about 250 m south of the west yard, about 540 ft high."
+28,11001,obstructed,85.25948590465013,323.212713545435,163.7639981616868,"New building frame reported about 150 m northwest of the depot, height 540 ft."
+29,11001,obstructed,1326.676674090864,1110.6594633373443,137.64308310827627,"New crane reported about 300 m south-southwest of the water tower, height 450 ft."
+30,11001,obstructed,233.1306455027571,937.1016908990747,123.31081120044435,"There is now a crane about 250 m northeast of the west yard, roughly 400 ft above the ground."
+31,11001,obstructed,143.95757398787143,35.72601822125083,127.5202624671339,Crews erected a lattice mast about 150 m south-southwest of the depot this morning; it is 420 ft tall.
+32,11001,obstructed,71.98920004448456,487.04955661507177,119.91316755756051,"There is now a crane about 300 m south of the west yard, roughly 390 ft above the ground."
+33,11001,obstructed,886.6448021514054,262.09923016171166,157.83530188814368,"A scaffold tower has gone up about 250 m north-northeast of the south gate, standing 158 metres."
+34,11001,obstructed,734.2697648049045,1596.9251138042987,126.56682436897785,Crews erected a building frame about 100 m northwest of the north gate this morning; it is 127 metres tall.
+35,11001,obstructed,840.9997665106064,1406.831332744124,127.834002135441,"A lattice mast has gone up about 150 m south-southeast of the north gate, standing 43 storeys."
+36,11001,none,1244.61131476767,570.9216244440105,0,"New building frame about 400 m southwest of the east yard, height 27 metres."
+37,11001,none,1041.97429278174,513.8104438298228,0,Obstruction light out of service on the scaffold tower about 350 m southeast of Central Square.
+38,11001,none,313.1296132915475,715.1541252000217,0,Temporary event: crowd expected about 300 m east-southeast of the west yard; no structures involved.
+39,11001,none,908.7849351782368,278.92325115726584,0,"New crane about 250 m north-northeast of the south gate, height 260 ft."
+40,11001,none,1005.0138591713107,1080.9983492775023,0,The warning light on the chimney stack about 350 m northeast of Central Square has failed.
+41,11001,none,881.0752951385542,907.9128272907562,0,Road closure about 150 m northeast of Central Square until further notice.
+42,11001,none,506.56591592035323,1499.060731850845,0,"A small telecom tower was put up about 300 m west of the north gate, only 31 metres tall."
+43,11001,none,1107.0651511045742,798.5382015774109,0,Obstruction light out of service on the crane about 300 m east of Central Square.
+44,11001,none,271.5506602126414,505.96614300506707,0,Power outage affecting the area about 300 m north-northeast of the depot.
+45,11001,none,984.5377721833632,1213.6139448743797,0,"New tower crane about 400 m south-southeast of the north gate, height 90 ft."
+46,11001,none,1533.9050652877515,1591.2791440438334,0,Obstruction light out of service on the building frame about 250 m northeast of the water tower.
+47,11001,none,106.7449101153656,74.15212184967058,0,Power outage affecting the area about 150 m southwest of the depot.
+48,11002,obstructed,247.07336393061644,45.51992042504214,159.0304811659033,Crews erected a scaffold tower about 150 m south-southeast of the depot this morning; it is 159 metres tall.
+49,11002,obstructed,480.9793667519099,1128.215797077585,122.42802238552312,"A chimney stack has gone up about 400 m southeast of the hangar, standing 400 ft."
+50,11002,obstructed,1345.1317590433503,849.4209522839503,134.52715167045469,"New building frame reported about 200 m west-northwest of the east yard, height 440 ft."
+51,11002,obstructed,685.1056730677058,222.1158979792243,130.47377470423768,"New building frame reported about 200 m north-northwest of the south gate, height 130 metres."
+52,11002,obstructed,1194.9536321012426,1239.8862275516228,150.9445095035926,"New chimney stack reported about 250 m southwest of the water tower, height 500 ft."
+53,11002,obstructed,800.4149080229917,607.4070806067375,127.6877135027938,"New tower crane reported about 200 m south of Central Square, height 420 ft."
+54,11002,obstructed,803.8767925022366,981.4125253481902,139.1069900527125,"There is now a scaffold tower about 200 m north of Central Square, roughly 460 ft above the ground."
+55,11002,obstructed,284.58614020367355,129.63512468787962,150.2762545294965,"New scaffold tower reported about 100 m southeast of the depot, height 490 ft."
+56,11002,obstructed,737.0516497277675,425.39544255544683,165.4536618499206,Crews erected a tower crane about 400 m south of Central Square this morning; it is 540 ft tall.
+57,11002,obstructed,897.738251509521,1058.4363112008443,156.11395379961314,Crews erected a lattice mast about 300 m north-northeast of Central Square this morning; it is 156 metres tall.
+58,11002,obstructed,940.6109933142986,99.30597178955871,134.804393711216,"Heads up: lattice mast about 150 m east-northeast of the south gate, about 440 ft high."
+59,11002,obstructed,968.0587309953731,222.45215310888344,168.96331134607544,"Heads up: crane about 250 m northeast of the south gate, about 169 metres high."
+60,11002,none,1266.0096369771861,1124.0821117324294,0,"A small scaffold tower was put up about 300 m south-southwest of the water tower, only 65 metres tall."
+61,11002,none,931.4645777872468,756.2041734999889,0,Obstruction light out of service on the telecom tower about 150 m east-southeast of Central Square.
+62,11002,none,1202.971943933479,768.8903382003733,0,Temporary event: crowd expected about 350 m west of the east yard; no structures involved.
+63,11002,none,618.4520682326554,516.2669809440556,0,"A small crane was put up about 350 m south-southwest of Central Square, only 37 metres tall."
+64,11002,none,998.7739462285086,474.9864378679256,0,The warning light on the chimney stack about 400 m south-southeast of Central Square has failed.
+65,11002,none,501.94223172993713,1571.5093767618741,0,Temporary event: crowd expected about 300 m west of the north gate; no structures involved.
+66,11002,none,1098.1754406057998,1469.5278041451747,0,"A small scaffold tower was put up about 300 m east-southeast of the north gate, only 30 metres tall."
+67,11002,none,1273.8051224830192,818.6819366572473,0,The warning light on the telecom tower about 300 m west of the east yard has failed.
+68,11002,none,567.7764597461085,921.5913083372069,0,Power outage affecting the area about 250 m west-northwest of Central Square.
+69,11002,none,83.49381464781906,338.5903399986731,0,"A small telecom tower was put up about 200 m northwest of the depot, only 43 metres tall."
+70,11002,none,1315.8439822316125,370.3576369634948,0,The warning light on the building frame about 200 m north-northwest of the pumping station has failed.
+71,11002,none,929.240628477925,1233.9349542559453,0,GNSS interference reported about 350 m south-southeast of the north gate.
+72,11003,obstructed,1453.2620522925574,1516.829995610193,139.77755464715355,"New scaffold tower reported about 150 m north-northeast of the water tower, height 460 ft."
+73,11003,obstructed,1160.906754749092,1351.8025421402972,169.38356542492033,"Heads up: tower crane about 250 m west-southwest of the water tower, about 56 storeys high."
+74,11003,obstructed,914.7282853198659,1065.398509932519,119.25575664202047,"There is now a scaffold tower about 300 m north-northeast of Central Square, roughly 40 storeys above the ground."
+75,11003,obstructed,164.30505466986904,575.9931907735822,162.4224288879873,"A building frame has gone up about 250 m south-southeast of the west yard, standing 530 ft."
+76,11003,obstructed,905.9774696541729,105.96688977028404,149.48189030942876,"There is now a tower crane about 100 m east-northeast of the south gate, roughly 149 metres above the ground."
+77,11003,obstructed,1352.150010789405,1438.2744673501372,166.76666415759556,"Heads up: tower crane about 50 m northwest of the water tower, about 56 storeys high."
+78,11003,obstructed,1317.897519997394,1573.27045274046,141.55795360933826,"A building frame has gone up about 200 m north-northwest of the water tower, standing 460 ft."
+79,11003,obstructed,1000.789760876137,570.4332339357766,135.57261083752306,"There is now a scaffold tower about 300 m southeast of Central Square, roughly 136 metres above the ground."
+80,11003,obstructed,375.1315408731385,1420.966463818724,147.81154072979535,"A scaffold tower has gone up about 200 m east of the hangar, standing 148 metres."
+81,11003,obstructed,678.2957211738149,654.2678064587349,150.54609486115243,"There is now a crane about 200 m southwest of Central Square, roughly 490 ft above the ground."
+82,11003,obstructed,1302.6927473416652,1195.161652610599,133.45559173870348,"New building frame reported about 250 m south-southwest of the water tower, height 133 metres."
+83,11003,obstructed,611.7060295749465,298.87652741295057,133.6073241524231,"There is now a crane about 300 m northwest of the south gate, roughly 440 ft above the ground."
+84,11003,none,1430.4462879571447,979.3858098862902,0,"A small tower crane was put up about 200 m north-northwest of the east yard, only 72 metres tall."
+85,11003,none,812.4744637861038,459.3578303181822,0,Obstruction light out of service on the building frame about 350 m south of Central Square.
+86,11003,none,264.0802645100523,487.1046948534243,0,Power outage affecting the area about 300 m north-northeast of the depot.
+87,11003,none,364.1484927351973,1417.4535583242293,0,"New lattice mast about 150 m east of the hangar, height 24 storeys."
+88,11003,none,1414.2519567847528,234.17415711428973,0,The warning light on the telecom tower right next to the pumping station has failed.
+89,11003,none,410.8772529863684,834.4533272573544,0,Road closure about 350 m east of the west yard until further notice.
+90,11003,none,1344.8574971487485,300.45701847713866,0,"A small scaffold tower was put up about 100 m north-northwest of the pumping station, only 75 metres tall."
+91,11003,none,1414.2519567847528,234.17415711428973,0,The warning light on the chimney stack right next to the pumping station has failed.
+92,11003,none,1111.662648997697,1588.152873873111,0,Temporary event: crowd expected about 300 m east of the north gate; no structures involved.
+93,11003,none,500.266878025972,274.2710414072377,0,"A small scaffold tower was put up about 300 m east-northeast of the depot, only 160 ft tall."
+94,11003,none,961.4249149173221,78.4010469970891,0,The warning light on the telecom tower about 150 m east of the south gate has failed.
+95,11003,none,64.1629300037657,405.3240367399649,0,GNSS interference reported about 250 m north-northwest of the depot.
+96,11004,obstructed,540.2859676369724,1164.9337447252065,155.28727041138265,"New lattice mast reported about 400 m southeast of the hangar, height 155 metres."
+97,11004,obstructed,975.9607902173223,1524.894612409797,140.05039960555982,Crews erected a scaffold tower about 200 m east of the north gate this morning; it is 140 metres tall.
+98,11004,obstructed,944.7894400998539,185.3548940574207,166.22041485609088,"Heads up: building frame about 200 m northeast of the south gate, about 55 storeys high."
+99,11004,obstructed,1210.4808068845516,1569.4648477911564,127.80688115641382,"There is now a crane about 250 m northwest of the water tower, roughly 420 ft above the ground."
+100,11004,obstructed,1136.9157924154777,1070.1451528403297,123.94935517756416,"New telecom tower reported about 400 m southwest of the water tower, height 124 metres."
+101,11004,obstructed,152.0226878680358,1224.0183097984757,132.9370055236843,"There is now a telecom tower about 200 m south-southwest of the hangar, roughly 440 ft above the ground."
+102,11004,obstructed,689.065150001933,290.4139793086042,115.32787071655005,"Heads up: telecom tower about 250 m north-northwest of the south gate, about 38 storeys high."
+103,11004,obstructed,1107.7863531230116,1476.9068029295722,132.01929198374904,"Heads up: scaffold tower about 300 m west-northwest of the water tower, about 132 metres high."
+104,11004,obstructed,670.2743973711357,508.33636165934416,163.17457785836234,"New telecom tower reported about 300 m south-southwest of Central Square, height 540 ft."
+105,11004,obstructed,1238.1837031907098,118.05582416368256,116.8611743935202,"Heads up: scaffold tower about 200 m west-southwest of the pumping station, about 380 ft high."
+106,11004,obstructed,1227.9610298585392,1109.310074697645,165.6048995009759,"Heads up: lattice mast about 350 m south-southwest of the water tower, about 166 metres high."
+107,11004,obstructed,1015.3481284125437,1314.8516109194509,118.54171644265901,Crews erected a tower crane about 300 m southeast of the north gate this morning; it is 119 metres tall.
+108,11004,none,1313.5344198448706,974.356782218593,0,"New chimney stack about 300 m northwest of the east yard, height 90 ft."
+109,11004,none,1319.987685296153,711.4173879750924,0,Obstruction light out of service on the tower crane about 250 m west-southwest of the east yard.
+110,11004,none,1194.541276261254,1276.055691455856,0,Temporary event: crowd expected about 250 m west-southwest of the water tower; no structures involved.
+111,11004,none,1053.300264440049,263.3222843877244,0,"New tower crane about 350 m northeast of the south gate, height 240 ft."
+112,11004,none,868.1955087868624,1388.4373447647113,0,Obstruction light out of service on the tower crane about 200 m south-southeast of the north gate.
+113,11004,none,792.9383629495677,478.4394930845762,0,Road closure about 300 m south of Central Square until further notice.
+114,11004,none,435.06679477891856,386.21761734527274,0,"A small tower crane was put up about 300 m northeast of the depot, only 44 metres tall."
+115,11004,none,622.4256207709157,1460.7211658013523,0,The warning light on the chimney stack about 200 m west-southwest of the north gate has failed.
+116,11004,none,407.3669575527461,996.8383201320185,0,Power outage affecting the area about 400 m east-northeast of the west yard.
+117,11004,none,561.8171997051134,755.0233131762358,0,"A small tower crane was put up about 250 m west of Central Square, only 250 ft tall."
+118,11004,none,752.2797101890259,320.0446545376476,0,Obstruction light out of service on the crane about 250 m north of the south gate.
+119,11004,none,69.75219102053404,616.6917939333233,0,Road closure about 200 m south of the west yard until further notice.
+120,11005,obstructed,1167.2717959169229,307.18982456331236,156.85488965815148,"There is now a chimney stack about 250 m west-northwest of the pumping station, roughly 510 ft above the ground."
+121,11005,obstructed,611.3164580910399,1304.1889314454343,126.38732104894711,"There is now a lattice mast about 300 m southwest of the north gate, roughly 410 ft above the ground."
+122,11005,obstructed,351.1235487819478,526.9469169441222,130.85408238702135,"A chimney stack has gone up about 350 m north-northeast of the depot, standing 131 metres."
+123,11005,obstructed,709.656558673989,229.89786857549177,132.7532452626995,"A chimney stack has gone up about 200 m north-northwest of the south gate, standing 440 ft."
+124,11005,obstructed,178.5156910115477,739.2177762587094,166.73019771430867,"There is now a lattice mast about 150 m east-southeast of the west yard, roughly 56 storeys above the ground."
+125,11005,obstructed,769.4049314879483,1011.4160665023768,117.40368651114917,Crews erected a lattice mast about 200 m north of Central Square this morning; it is 117 metres tall.
+126,11005,obstructed,1521.175443984359,273.55890079014296,125.58868892609341,"New scaffold tower reported about 150 m east-northeast of the pumping station, height 410 ft."
+127,11005,obstructed,168.28025061093896,1162.4015993744154,155.1349704438294,"New chimney stack reported about 250 m south of the hangar, height 155 metres."
+128,11005,obstructed,243.60838663820027,497.51869312284305,152.75563214341582,"Heads up: telecom tower about 300 m north of the depot, about 51 storeys high."
+129,11005,obstructed,785.5772210150961,587.825648762775,161.16753797146538,"Heads up: building frame about 200 m south of Central Square, about 530 ft high."
+130,11005,obstructed,300.83342590752443,542.5770613025927,147.7776164772731,"There is now a scaffold tower about 350 m north-northeast of the depot, roughly 148 metres above the ground."
+131,11005,obstructed,1156.4935626497866,1438.217726833594,132.941293492954,"Heads up: crane about 250 m west of the water tower, about 440 ft high."
+132,11005,none,80.89799679717603,798.5293034151658,0,"New lattice mast right next to the west yard, height 28 metres."
+133,11005,none,1062.608882499174,91.96159429735751,0,Obstruction light out of service on the tower crane about 250 m east of the south gate.
+134,11005,none,994.393981078704,1324.7255615135425,0,GNSS interference reported about 300 m southeast of the north gate.
+135,11005,none,190.32965646399907,1175.4144113544112,0,"A small telecom tower was put up about 200 m south of the hangar, only 50 metres tall."
+136,11005,none,689.4917749920088,1168.250454691621,0,The warning light on the crane about 400 m north-northwest of Central Square has failed.
+137,11005,none,208.34818039624068,899.0675905786936,0,GNSS interference reported about 200 m east-northeast of the west yard.
+138,11005,none,877.974063145003,1016.365686881978,0,"A small building frame was put up about 250 m north-northeast of Central Square, only 15 storeys tall."
+139,11005,none,225.37921123812535,304.3170266679635,0,The warning light on the telecom tower about 100 m north-northeast of the depot has failed.
+140,11005,none,239.71865841204016,139.18827584432165,0,Road closure about 50 m south-southeast of the depot until further notice.
+141,11005,none,1133.2861727625707,1533.026815182226,0,"New chimney stack about 300 m west-northwest of the water tower, height 45 metres."
+142,11005,none,1062.608882499174,91.96159429735751,0,The warning light on the chimney stack about 250 m east of the south gate has failed.
+143,11005,none,93.60507829517317,880.821283374586,0,Road closure about 100 m north-northeast of the west yard until further notice.
+144,11006,obstructed,260.83502265829406,839.6030666160059,130.75085877967456,Crews erected a building frame about 200 m east of the west yard this morning; it is 430 ft tall.
+145,11006,obstructed,1093.41471080047,1453.8677655078593,138.21311040553454,"A chimney stack has gone up about 300 m east-southeast of the north gate, standing 138 metres."
+146,11006,obstructed,1253.764414678905,403.46510544949757,135.68332508590913,Crews erected a telecom tower about 250 m northwest of the pumping station this morning; it is 450 ft tall.
+147,11006,obstructed,1493.4189327339784,1206.8573513785968,155.06249463400792,"New lattice mast reported about 200 m south-southeast of the water tower, height 155 metres."
+148,11006,obstructed,877.5066236072834,1291.7384232118848,161.81559520632607,"Heads up: tower crane about 250 m south-southeast of the north gate, about 162 metres high."
+149,11006,obstructed,934.2057157145224,62.295975791045954,139.3922308803103,"There is now a building frame about 150 m east of the south gate, roughly 139 metres above the ground."
+150,11006,obstructed,507.0666589375351,1013.2098077089659,136.94478140904755,"New tower crane reported about 350 m northwest of Central Square, height 450 ft."
+151,11006,obstructed,1143.0015657037568,65.73902003084307,127.28137773826668,Crews erected a lattice mast about 300 m west-southwest of the pumping station this morning; it is 127 metres tall.
+152,11006,obstructed,320.76648996392214,400.2533676100976,148.02202629651302,"There is now a scaffold tower about 250 m north-northeast of the depot, roughly 148 metres above the ground."
+153,11006,obstructed,1356.477352039181,515.5364098572484,161.21845250930798,"A chimney stack has gone up about 300 m north of the pumping station, standing 161 metres."
+154,11006,obstructed,747.9182523108053,427.53767810763355,163.25964901593346,"A tower crane has gone up about 400 m south of Central Square, standing 163 metres."
+155,11006,obstructed,1135.7791637519379,855.4462144702958,159.86573951325423,"New building frame reported about 350 m east of Central Square, height 160 metres."
+156,11006,none,226.67553551507584,430.4366625080361,0,"A small scaffold tower was put up about 250 m north of the depot, only 46 metres tall."
+157,11006,none,1572.5071067859378,178.2584542312353,0,The warning light on the crane about 150 m east of the pumping station has failed.
+158,11006,none,289.19439025403653,820.856567216131,0,GNSS interference reported about 250 m east of the west yard.
+159,11006,none,1562.1930024269325,1542.431921679698,0,"A small lattice mast was put up about 200 m northeast of the water tower, only 180 ft tall."
+160,11006,none,90.31970895013934,960.4030281625132,0,The warning light on the telecom tower about 150 m north-northeast of the west yard has failed.
+161,11006,none,1572.1153452466415,519.9330469964815,0,Power outage affecting the area about 300 m south of the east yard.
+162,11006,none,145.0227316024618,387.0722180913214,0,"New tower crane about 200 m north-northwest of the depot, height 170 ft."
+163,11006,none,837.6336313233222,584.2230601069458,0,The warning light on the chimney stack about 200 m south of Central Square has failed.
+164,11006,none,408.23093926929846,714.3949993329039,0,Temporary event: crowd expected about 350 m east-southeast of the west yard; no structures involved.
+165,11006,none,134.55065915454654,753.2492852252954,0,"New lattice mast about 100 m east-southeast of the west yard, height 59 metres."
+166,11006,none,828.4071715209484,1119.562632556257,0,The warning light on the scaffold tower about 300 m north of Central Square has failed.
+167,11006,none,276.3786555607732,490.86876783041333,0,Power outage affecting the area about 300 m north-northeast of the depot.
+168,11007,obstructed,452.48180367270123,1273.4158386271074,126.52031951603956,"New scaffold tower reported about 300 m east-southeast of the hangar, height 410 ft."
+169,11007,obstructed,184.0225625334851,145.04670362074722,123.60150607042556,"Heads up: building frame about 50 m south-southwest of the depot, about 124 metres high."
+170,11007,obstructed,1030.8211601987127,327.4588564104146,165.31082999502405,"New building frame reported about 350 m northeast of the south gate, height 540 ft."
+171,11007,obstructed,720.5801273287888,1488.5660543203533,130.98411420612274,"There is now a tower crane about 100 m southwest of the north gate, roughly 430 ft above the ground."
+172,11007,obstructed,951.9644193678835,801.0428801510498,136.5725632034264,"New chimney stack reported about 150 m east of Central Square, height 450 ft."
+173,11007,obstructed,27.63804323348129,601.2667490585587,163.70990849211788,"Heads up: chimney stack about 200 m south of the west yard, about 540 ft high."
+174,11007,obstructed,1134.1467869083451,1251.2230342888622,125.9231405262282,Crews erected a chimney stack about 300 m west-southwest of the water tower this morning; it is 410 ft tall.
+175,11007,obstructed,162.17775350107414,478.4915077583575,116.73885756736838,"Heads up: crane about 300 m north of the depot, about 117 metres high."
+176,11007,obstructed,652.8799227299639,1370.9613987184937,136.03711260678256,"Heads up: scaffold tower about 250 m southwest of the north gate, about 45 storeys high."
+177,11007,obstructed,1340.2245276306633,255.03583446116255,127.96047269625714,"A building frame has gone up about 100 m northwest of the pumping station, standing 128 metres."
+178,11007,obstructed,925.2443555526763,338.4922351279574,135.30940956230353,"There is now a chimney stack about 300 m north-northeast of the south gate, roughly 440 ft above the ground."
+179,11007,obstructed,491.1387388138792,649.2987192055593,144.42184322146068,"Heads up: chimney stack about 350 m west-southwest of Central Square, about 470 ft high."
+180,11007,none,947.7405300971213,597.4940941319506,0,"New scaffold tower about 250 m southeast of Central Square, height 59 metres."
+181,11007,none,319.1032495917229,64.72511293030401,0,Obstruction light out of service on the lattice mast about 200 m southeast of the depot.
+182,11007,none,1442.366140167176,804.8016063731754,0,Power outage affecting the area about 100 m west of the east yard.
+183,11007,none,555.8635018475738,1257.6794510522245,0,"A small crane was put up about 400 m southwest of the north gate, only 8 storeys tall."
+184,11007,none,1492.853870894959,907.8951959701013,0,Obstruction light out of service on the lattice mast about 100 m north-northwest of the east yard.
+185,11007,none,1158.3950984209669,1019.694048398782,0,Temporary event: crowd expected about 400 m east-northeast of Central Square; no structures involved.
+186,11007,none,1067.518967202817,754.5763917677378,0,"A small lattice mast was put up about 250 m east of Central Square, only 29 metres tall."
+187,11007,none,402.5497193791999,528.0715916812875,0,Obstruction light out of service on the building frame about 400 m north-northeast of the depot.
+188,11007,none,1338.74747429404,477.21106369580116,0,Road closure about 300 m north-northwest of the pumping station until further notice.
+189,11007,none,653.7569599175868,448.63735413353345,0,"New scaffold tower about 400 m south-southwest of Central Square, height 100 ft."
+190,11007,none,653.0197939801781,111.80547015148292,0,The warning light on the building frame about 150 m west-northwest of the south gate has failed.
+191,11007,none,1533.1281161677748,431.25484306226997,0,GNSS interference reported about 250 m north-northeast of the pumping station.
+192,11008,obstructed,1524.7390073311908,1058.2784150481025,168.63956149975786,"Heads up: tower crane about 250 m north of the east yard, about 169 metres high."
+193,11008,obstructed,1138.5812551341735,645.2320611337965,156.16492002355932,"There is now a crane about 350 m east-southeast of Central Square, roughly 156 metres above the ground."
+194,11008,obstructed,1327.5943409634735,64.32822141252394,162.84977905974768,"There is now a lattice mast about 150 m south-southwest of the pumping station, roughly 163 metres above the ground."
+195,11008,obstructed,893.9919383149813,496.5434673598002,126.53907650733304,"New telecom tower reported about 300 m south-southeast of Central Square, height 42 storeys."
+196,11008,obstructed,470.0341458176384,1265.5825939661047,168.24314029227628,"A scaffold tower has gone up about 300 m east-southeast of the hangar, standing 56 storeys."
+197,11008,obstructed,1426.3739332312405,327.9193322131878,134.40960021000188,"New tower crane reported about 150 m north-northeast of the pumping station, height 440 ft."
+198,11008,obstructed,1039.2656239232497,639.3836925865978,167.84844408369366,"New chimney stack reported about 300 m southeast of Central Square, height 550 ft."
+199,11008,obstructed,1367.9193581711568,122.4562235888417,154.9726348822369,Crews erected a telecom tower about 100 m south-southwest of the pumping station this morning; it is 155 metres tall.
+200,11008,obstructed,1120.5721919377224,112.99541647781143,119.17411586349573,"Heads up: lattice mast about 300 m west-southwest of the pumping station, about 40 storeys high."
+201,11008,obstructed,839.316056087266,133.4724152534376,158.6151463081062,"New chimney stack reported about 100 m north-northeast of the south gate, height 159 metres."
+202,11008,obstructed,978.758204041249,1442.7288573870262,137.26578562632795,"New lattice mast reported about 200 m east-southeast of the north gate, height 46 storeys."
+203,11008,obstructed,1581.457227715266,997.6931908292524,154.79743909082677,"Heads up: lattice mast about 200 m north of the east yard, about 510 ft high."
+204,11008,none,1086.4611758571302,428.4416250956118,0,"New crane about 400 m northwest of the pumping station, height 68 metres."
+205,11008,none,1451.7485471784182,855.3245879833149,0,The warning light on the lattice mast about 100 m west-northwest of the east yard has failed.
+206,11008,none,307.6765020857771,899.4082901233705,0,Temporary event: crowd expected about 300 m east-northeast of the west yard; no structures involved.
+207,11008,none,119.15799048388251,608.6527401932509,0,"New scaffold tower about 200 m south-southeast of the west yard, height 53 metres."
+208,11008,none,780.753194682869,592.2540565666013,0,Obstruction light out of service on the chimney stack about 200 m south of Central Square.
+209,11008,none,1348.623054940784,204.67042967315248,0,Temporary event: crowd expected about 50 m west of the pumping station; no structures involved.
+210,11008,none,1251.164815151,1489.5874921143566,0,"New telecom tower about 150 m west-northwest of the water tower, height 150 ft."
+211,11008,none,615.23833961433,193.12503496172653,0,Obstruction light out of service on the building frame about 250 m northwest of the south gate.
+212,11008,none,417.94993529914046,421.8999860976025,0,Power outage affecting the area about 300 m northeast of the depot.
+213,11008,none,153.20324200150495,1087.9622936054132,0,"New crane about 300 m north-northeast of the west yard, height 56 metres."
+214,11008,none,697.2944542379569,60.882191132498775,0,The warning light on the scaffold tower about 100 m west of the south gate has failed.
+215,11008,none,653.543022869555,28.322920614236757,0,Temporary event: crowd expected about 150 m west of the south gate; no structures involved.
+216,11009,obstructed,785.8370362950675,841.2056916127035,145.6984988313519,"Heads up: chimney stack about 50 m north-northwest of Central Square, about 146 metres high."
+217,11009,obstructed,1473.5000837730224,900.1494687590242,146.1192053300402,"Heads up: building frame about 150 m northwest of the east yard, about 146 metres high."
+218,11009,obstructed,710.6565860495025,1066.043905297117,135.17241666018936,"Heads up: telecom tower about 300 m north-northwest of Central Square, about 440 ft high."
+219,11009,obstructed,1074.3651081044047,142.27119531611478,150.34093383581245,"A crane has gone up about 300 m east-northeast of the south gate, standing 490 ft."
+220,11009,obstructed,50.441098505692494,399.5887719216494,121.32524059489877,"A chimney stack has gone up about 250 m northwest of the depot, standing 121 metres."
+221,11009,obstructed,1592.5138398376432,1260.8775178203218,160.82671860509294,"Heads up: crane about 250 m southeast of the water tower, about 530 ft high."
+222,11009,obstructed,533.1951587717756,165.82277924111165,125.09159718458494,"New crane reported about 300 m west-northwest of the south gate, height 410 ft."
+223,11009,obstructed,1137.025512646263,258.505014206543,117.5727419147443,Crews erected a lattice mast about 250 m west-northwest of the pumping station this morning; it is 39 storeys tall.
+224,11009,obstructed,63.411825206978456,1358.0801400477815,164.5191223804007,"Heads up: tower crane about 150 m west-southwest of the hangar, about 165 metres high."
+225,11009,obstructed,446.349843398437,577.322989095702,132.17448254206283,"There is now a scaffold tower about 400 m west-southwest of Central Square, roughly 430 ft above the ground."
+226,11009,obstructed,166.35339478150524,537.0878241932191,124.09169069930962,"New crane reported about 300 m south-southeast of the west yard, height 410 ft."
+227,11009,obstructed,974.872166246163,1593.5940284154426,147.1641238613719,"There is now a lattice mast about 200 m east-northeast of the north gate, roughly 480 ft above the ground."
+228,11009,none,1027.3602813809193,721.4936504046875,0,"A small telecom tower was put up about 250 m east-southeast of Central Square, only 76 metres tall."
+229,11009,none,830.3076988644714,440.54708114726077,0,Obstruction light out of service on the scaffold tower about 350 m south of Central Square.
+230,11009,none,442.322391530103,1189.293717309095,0,Temporary event: crowd expected about 300 m southeast of the hangar; no structures involved.
+231,11009,none,973.1225518494085,1469.1439949742855,0,"New crane about 200 m east-southeast of the north gate, height 41 metres."
+232,11009,none,864.1512922928488,355.1182804073417,0,The warning light on the building frame about 300 m north-northeast of the south gate has failed.
+233,11009,none,364.35097508611085,1437.8919649176153,0,Road closure about 150 m east-northeast of the hangar until further notice.
+234,11009,none,1094.7709232205402,1584.813042248314,0,"A small scaffold tower was put up about 300 m east of the north gate, only 140 ft tall."
+235,11009,none,830.3076988644714,440.54708114726077,0,The warning light on the scaffold tower about 350 m south of Central Square has failed.
+236,11009,none,227.1719802853644,1520.7804386438324,0,Road closure about 100 m north-northeast of the hangar until further notice.
+237,11009,none,138.7940905346415,1090.8828386003988,0,"A small chimney stack was put up about 300 m north-northeast of the west yard, only 14 storeys tall."
+238,11009,none,406.8629282001627,258.07373219617966,0,Obstruction light out of service on the chimney stack about 200 m east-northeast of the depot.
+239,11009,none,733.4958973007881,694.3916355499841,0,Power outage affecting the area about 100 m south-southwest of Central Square.
+240,11010,obstructed,1143.5056047868786,1099.2062878018837,160.1240139039216,Crews erected a tower crane about 400 m southwest of the water tower this morning; it is 160 metres tall.
+241,11010,obstructed,1257.9383772502513,251.97591310526076,121.01178194284554,Crews erected a tower crane about 150 m west-northwest of the pumping station this morning; it is 400 ft tall.
+242,11010,obstructed,1150.6793295209136,867.6756806956026,155.25138613079406,"New lattice mast reported about 350 m east of Central Square, height 155 metres."
+243,11010,obstructed,1433.3385106957444,406.06313680865185,137.6379469560754,Crews erected a scaffold tower about 200 m north of the pumping station this morning; it is 450 ft tall.
+244,11010,obstructed,159.95369301855897,1121.750243064472,140.40503298558312,"Heads up: building frame about 300 m south of the hangar, about 47 storeys high."
+245,11010,obstructed,865.328048012972,965.1748139553033,120.53909705547713,"New crane reported about 200 m north-northeast of Central Square, height 40 storeys."
+246,11010,obstructed,1361.5951456976718,1598.952462521523,129.01238655339247,Crews erected a crane about 200 m north of the water tower this morning; it is 129 metres tall.
+247,11010,obstructed,653.8086563698265,1450.9391786099234,119.4016490331174,"Heads up: lattice mast about 200 m southwest of the north gate, about 119 metres high."
+248,11010,obstructed,580.0930842641023,1099.9618725161517,137.5697454459036,"There is now a building frame about 350 m northwest of Central Square, roughly 46 storeys above the ground."
+249,11010,obstructed,927.8630132785569,345.0948792564038,118.6564237134223,"There is now a chimney stack about 300 m north-northeast of the south gate, roughly 119 metres above the ground."
+250,11010,obstructed,700.5400219985979,927.9581583007989,120.20285730634248,"Heads up: lattice mast about 150 m northwest of Central Square, about 390 ft high."
+251,11010,obstructed,125.36172149131329,181.36083921474935,144.14006215107423,Crews erected a scaffold tower about 100 m west-southwest of the depot this morning; it is 470 ft tall.
+252,11010,none,12.97495343467574,1509.6904716520787,0,"A small scaffold tower was put up about 200 m west-northwest of the hangar, only 68 metres tall."
+253,11010,none,1197.2588688657186,509.2810161365572,0,The warning light on the telecom tower about 350 m north-northwest of the pumping station has failed.
+254,11010,none,299.31164706293976,832.6509150929462,0,Temporary event: crowd expected about 250 m east of the west yard; no structures involved.
+255,11010,none,963.2487842104549,1207.2404718251018,0,"A small lattice mast was put up about 400 m south-southeast of the north gate, only 35 metres tall."
+256,11010,none,514.2330053273984,1227.529264960037,0,The warning light on the scaffold tower about 350 m east-southeast of the hangar has failed.
+257,11010,none,995.4920788828597,564.2424693707258,0,Power outage affecting the area about 300 m southeast of Central Square.
+258,11010,none,937.4850000846808,581.1532998027644,0,"A small crane was put up about 250 m south-southeast of Central Square, only 53 metres tall."
+259,11010,none,648.074294324023,1142.1678224439265,0,Obstruction light out of service on the chimney stack about 350 m north-northwest of Central Square.
+260,11010,none,1124.7197796332064,1286.3897111959905,0,Power outage affecting the area about 300 m west-southwest of the water tower.
+261,11010,none,839.8180869723584,1211.2497805943094,0,"New lattice mast about 350 m south of the north gate, height 12 storeys."
+262,11010,none,1268.0094697119753,450.7289095531805,0,Obstruction light out of service on the chimney stack about 300 m north-northwest of the pumping station.
+263,11010,none,903.7821289701991,137.51497477898394,0,GNSS interference reported about 150 m northeast of the south gate.
+264,11011,obstructed,467.2908157514723,1406.7433501503147,168.0034550102218,"New scaffold tower reported about 250 m east of the hangar, height 168 metres."
+265,11011,obstructed,901.6917320577296,900.8375196261195,138.62416331987524,"Heads up: telecom tower about 150 m northeast of Central Square, about 46 storeys high."
+266,11011,obstructed,1002.623869395774,281.1268355066368,115.02234551569741,"A building frame has gone up about 300 m northeast of the south gate, standing 380 ft."
+267,11011,obstructed,1159.0938496111296,660.3443992185023,161.65995066745435,"A chimney stack has gone up about 400 m east-southeast of Central Square, standing 162 metres."
+268,11011,obstructed,1450.511820676783,1370.9194653135457,141.75844630002595,Crews erected a building frame about 50 m east-southeast of the water tower this morning; it is 142 metres tall.
+269,11011,obstructed,923.665359343014,142.12724956505073,147.49680397578433,"New lattice mast reported about 150 m northeast of the south gate, height 147 metres."
+270,11011,obstructed,1156.8242146037194,1088.6225276672685,166.22693215029938,"There is now a chimney stack about 400 m southwest of the water tower, roughly 55 storeys above the ground."
+271,11011,obstructed,830.8761966477679,469.74087837072955,122.09423796970837,"A crane has gone up about 350 m south of Central Square, standing 400 ft."
+272,11011,obstructed,1311.1964012307587,420.50138796513005,123.93667024528708,"New scaffold tower reported about 250 m north-northwest of the pumping station, height 41 storeys."
+273,11011,obstructed,578.1949425258442,1099.2676932454694,122.02279867608387,"A scaffold tower has gone up about 350 m northwest of Central Square, standing 400 ft."
+274,11011,obstructed,566.5228581045316,1409.697807440163,152.86595772518476,"There is now a building frame about 250 m west-southwest of the north gate, roughly 153 metres above the ground."
+275,11011,obstructed,151.96237925766417,180.58676453191538,115.33100774875471,"There is now a crane about 50 m west-southwest of the depot, roughly 115 metres above the ground."
+276,11011,none,464.5747880747349,1217.4573013145998,0,"New telecom tower about 300 m southeast of the hangar, height 80 metres."
+277,11011,none,284.40407990058657,1446.1225759481551,0,The warning light on the building frame about 100 m east-northeast of the hangar has failed.
+278,11011,none,1087.2586270100242,305.9103565372947,0,Temporary event: crowd expected about 350 m west-northwest of the pumping station; no structures involved.
+279,11011,none,453.0074102833998,687.173550043998,0,"A small scaffold tower was put up about 350 m west-southwest of Central Square, only 190 ft tall."
+280,11011,none,297.89182502972903,451.2611769973516,0,Obstruction light out of service on the telecom tower about 250 m north-northeast of the depot.
+281,11011,none,1104.6900627926664,751.5785732175358,0,Temporary event: crowd expected about 300 m east of Central Square; no structures involved.
+282,11011,none,338.6352880418236,299.0298700747679,0,"A small lattice mast was put up about 150 m northeast of the depot, only 68 metres tall."
+283,11011,none,514.2699971289135,829.8632656285896,0,Obstruction light out of service on the crane about 300 m west of Central Square.
+284,11011,none,1303.4271414558077,1121.4127678389132,0,Power outage affecting the area about 300 m south-southwest of the water tower.
+285,11011,none,354.4118158780222,423.2704819388312,0,"New crane about 250 m northeast of the depot, height 69 metres."
+286,11011,none,1029.387432961105,406.63341968260306,0,The warning light on the tower crane about 400 m north-northeast of the south gate has failed.
+287,11011,none,538.9426559732035,16.815997747893263,0,Power outage affecting the area about 250 m west of the south gate.
+288,11012,obstructed,230.44740032306717,1427.1125166646782,146.72870152145774,"New scaffold tower reported about 50 m northeast of the hangar, height 147 metres."
+289,11012,obstructed,180.83807712564538,826.5741795041531,154.473420165302,Crews erected a telecom tower about 150 m east-northeast of the west yard this morning; it is 510 ft tall.
+290,11012,obstructed,1129.2937118224686,1087.7680652971108,131.85931611590317,"New scaffold tower reported about 400 m southwest of the water tower, height 430 ft."
+291,11012,obstructed,1128.1690717995018,1536.1023670905024,156.0161101696362,"New lattice mast reported about 300 m west-northwest of the water tower, height 510 ft."
+292,11012,obstructed,107.84717364058167,689.5472181239107,158.64766101430408,Crews erected a scaffold tower about 100 m south-southeast of the west yard this morning; it is 520 ft tall.
+293,11012,obstructed,663.6377263303322,194.77826553130183,148.40486003955667,Crews erected a crane about 200 m northwest of the south gate this morning; it is 490 ft tall.
+294,11012,obstructed,928.506740605317,1473.942937240411,154.82678797333932,"There is now a telecom tower about 150 m east-southeast of the north gate, roughly 155 metres above the ground."
+295,11012,obstructed,939.4802269413383,632.9605068046517,140.643955783067,"A building frame has gone up about 200 m southeast of Central Square, standing 47 storeys."
+296,11012,obstructed,1225.9091304593996,1115.0708073528958,158.40979598998956,Crews erected a building frame about 350 m south-southwest of the water tower this morning; it is 53 storeys tall.
+297,11012,obstructed,122.87737270061837,469.4757359661768,156.46209639715107,"New lattice mast reported about 300 m north-northwest of the depot, height 156 metres."
+298,11012,obstructed,542.1070706774666,175.07532387626838,139.4122886885035,"There is now a scaffold tower about 300 m west-northwest of the south gate, roughly 46 storeys above the ground."
+299,11012,obstructed,1297.4777087276814,142.557732664193,168.38377759235232,"A tower crane has gone up about 100 m west-southwest of the pumping station, standing 56 storeys."
+300,11012,none,393.2195887681674,686.5805246630871,0,"A small telecom tower was put up about 350 m east-southeast of the west yard, only 230 ft tall."
+301,11012,none,1478.7398623337594,366.5019016796881,0,Obstruction light out of service on the chimney stack about 200 m north-northeast of the pumping station.
+302,11012,none,1108.3180308114015,1116.629590152346,0,GNSS interference reported about 400 m southwest of the water tower.
+303,11012,none,848.1185304640452,85.21388821484379,0,"New building frame about 50 m northeast of the south gate, height 260 ft."
+304,11012,none,57.027719921137,721.7503851481757,0,The warning light on the chimney stack about 100 m south of the west yard has failed.
+305,11012,none,1529.8388951263032,1070.7954103920358,0,Temporary event: crowd expected about 250 m north of the east yard; no structures involved.
+306,11012,none,1227.410242834508,1569.7485767357039,0,"A small telecom tower was put up about 250 m northwest of the water tower, only 24 storeys tall."
+307,11012,none,927.6275313318791,819.1252227764134,0,Obstruction light out of service on the scaffold tower about 150 m east of Central Square.
+308,11012,none,1185.7024627316673,600.872235932466,0,Power outage affecting the area about 400 m west-southwest of the east yard.
+309,11012,none,1362.9615902161308,1556.7418015639623,0,"A small scaffold tower was put up about 150 m north-northwest of the water tower, only 240 ft tall."
+310,11012,none,916.8419313375399,357.08031885589105,0,Obstruction light out of service on the crane about 350 m north-northeast of the south gate.
+311,11012,none,150.2237142475849,1371.5595643316958,0,Road closure about 50 m west-southwest of the hangar until further notice.
+312,11013,obstructed,809.9471940219072,1387.5513091241553,120.78690241967185,"Heads up: chimney stack about 150 m south of the north gate, about 400 ft high."
+313,11013,obstructed,579.412226856578,1374.7170069407105,147.82524457802583,"Heads up: crane about 300 m southwest of the north gate, about 480 ft high."
+314,11013,obstructed,651.865203073889,553.197024923371,119.75668472118524,Crews erected a chimney stack about 300 m south-southwest of Central Square this morning; it is 40 storeys tall.
+315,11013,obstructed,683.8551197569595,618.9423258828695,130.054679357406,Crews erected a lattice mast about 200 m south-southwest of Central Square this morning; it is 43 storeys tall.
+316,11013,obstructed,1019.3333024621035,161.31105246710788,115.79779980581948,"A crane has gone up about 250 m east-northeast of the south gate, standing 380 ft."
+317,11013,obstructed,504.234562355334,84.24961074194019,149.00288825672374,Crews erected a telecom tower about 300 m west of the south gate this morning; it is 149 metres tall.
+318,11013,obstructed,768.3251827375784,481.7240157455517,149.9354558240036,"A scaffold tower has gone up about 300 m south of Central Square, standing 490 ft."
+319,11013,obstructed,1062.5515289019295,1160.321185851978,151.83307177134623,"There is now a tower crane about 400 m southwest of the water tower, roughly 152 metres above the ground."
+320,11013,obstructed,1247.4565971755092,706.9659500163926,121.30681550127547,"A scaffold tower has gone up about 300 m west-southwest of the east yard, standing 121 metres."
+321,11013,obstructed,1117.7789677615744,1529.5469297200686,129.41033497084405,"New telecom tower reported about 300 m west-northwest of the water tower, height 420 ft."
+322,11013,obstructed,425.91740583748765,643.5362947727775,155.15091136302001,"Heads up: scaffold tower about 400 m west-southwest of Central Square, about 510 ft high."
+323,11013,obstructed,1174.2124011207418,665.8001777699259,128.1269173446322,Crews erected a lattice mast about 400 m east-southeast of Central Square this morning; it is 420 ft tall.
+324,11013,none,796.1323224069748,735.512535268516,0,"New telecom tower about 50 m south of Central Square, height 100 ft."
+325,11013,none,1587.175133271635,5.213293346593595,0,The warning light on the scaffold tower about 250 m southeast of the pumping station has failed.
+326,11013,none,1312.615231361956,677.7901689486404,0,Temporary event: crowd expected about 250 m west-southwest of the east yard; no structures involved.
+327,11013,none,1293.7805102667478,444.9728899238764,0,"A small tower crane was put up about 250 m north-northwest of the pumping station, only 170 ft tall."
+328,11013,none,781.444591683464,744.7378906525639,0,Obstruction light out of service on the scaffold tower about 50 m south-southwest of Central Square.
+329,11013,none,385.09337631195814,429.0129345432359,0,Temporary event: crowd expected about 300 m northeast of the depot; no structures involved.
+330,11013,none,391.2543410926364,1153.2789011174523,0,"A small telecom tower was put up about 300 m southeast of the hangar, only 65 metres tall."
+331,11013,none,237.72916704124114,294.0455946758268,0,The warning light on the telecom tower about 100 m north-northeast of the depot has failed.
+332,11013,none,744.665218959855,773.7019019891749,0,GNSS interference reported about 50 m west-southwest of Central Square.
+333,11013,none,787.8443590853127,836.7688758635643,0,"A small chimney stack was put up right next to Central Square, only 230 ft tall."
+334,11013,none,520.8466477721063,119.88589588162988,0,Obstruction light out of service on the building frame about 300 m west-northwest of the south gate.
+335,11013,none,717.8624708814523,230.47718438737323,0,GNSS interference reported about 200 m north-northwest of the south gate.
+336,11014,obstructed,109.55261004485877,1198.9264146176818,121.2144297915578,Crews erected a scaffold tower about 200 m south-southwest of the hangar this morning; it is 121 metres tall.
+337,11014,obstructed,1227.3673947072057,1353.3273304444226,115.86175829733507,"There is now a scaffold tower about 200 m west-southwest of the water tower, roughly 116 metres above the ground."
+338,11014,obstructed,860.1008594015178,672.7698388296426,142.22690926466822,Crews erected a crane about 150 m south-southeast of Central Square this morning; it is 142 metres tall.
+339,11014,obstructed,1442.4498781892569,1006.1673893808386,131.05543784594076,"A chimney stack has gone up about 250 m north-northwest of the east yard, standing 430 ft."
+340,11014,obstructed,914.0868578314133,160.5876490159945,151.11134907832226,"New crane reported about 150 m northeast of the south gate, height 500 ft."
+341,11014,obstructed,1359.1791452448997,913.9870156055167,133.98750589927795,"A building frame has gone up about 200 m west-northwest of the east yard, standing 134 metres."
+342,11014,obstructed,522.5236016200812,938.690404216851,168.93842093649076,"There is now a lattice mast about 300 m west-northwest of Central Square, roughly 56 storeys above the ground."
+343,11014,obstructed,1436.8534537919818,144.56131930729902,157.02459557697577,"A telecom tower has gone up about 50 m south-southeast of the pumping station, standing 157 metres."
+344,11014,obstructed,1476.8289538876197,391.66857951480335,164.50010398828522,"There is now a lattice mast about 200 m north-northeast of the pumping station, roughly 165 metres above the ground."
+345,11014,obstructed,1263.069550403831,282.46893284342053,144.92377403772392,"There is now a lattice mast about 150 m west-northwest of the pumping station, roughly 145 metres above the ground."
+346,11014,obstructed,1491.0475746057136,941.2377657517723,152.63698015132246,Crews erected a lattice mast about 150 m north-northwest of the east yard this morning; it is 153 metres tall.
+347,11014,obstructed,1353.1326287030881,1138.4775260098766,161.04133069238748,Crews erected a crane about 250 m south of the water tower this morning; it is 161 metres tall.
+348,11014,none,869.2039577302887,716.4523469195532,0,"A small scaffold tower was put up about 100 m southeast of Central Square, only 52 metres tall."
+349,11014,none,341.26176784267983,599.9751603891357,0,The warning light on the telecom tower about 350 m southeast of the west yard has failed.
+350,11014,none,424.1780475676011,1596.035978210702,0,GNSS interference reported about 300 m northeast of the hangar.
+351,11014,none,160.1497405340746,1246.191134127655,0,"New tower crane about 150 m south-southwest of the hangar, height 59 metres."
+352,11014,none,460.67255837221575,527.8171803105297,0,Obstruction light out of service on the building frame about 400 m northeast of the depot.
+353,11014,none,756.2369788403635,309.7104161453121,0,Power outage affecting the area about 250 m north of the south gate.
+354,11014,none,955.2382042979506,1583.6699389517398,0,"A small crane was put up about 150 m east-northeast of the north gate, only 11 storeys tall."
+355,11014,none,552.2266918969647,1051.6333953929916,0,The warning light on the tower crane about 350 m northwest of Central Square has failed.
+356,11014,none,120.12837473390441,740.9305263008478,0,GNSS interference reported about 100 m southeast of the west yard.
+357,11014,none,584.5484603596014,535.9842759318313,0,"New scaffold tower about 350 m southwest of Central Square, height 210 ft."
+358,11014,none,667.4899466154573,67.93065429556471,0,Obstruction light out of service on the tower crane about 150 m west of the south gate.
+359,11014,none,358.6149611285041,907.6317948990136,0,Road closure about 350 m east-northeast of the west yard until further notice.
+360,11015,obstructed,703.1072725957515,1292.0136386280935,158.62199752119636,"A scaffold tower has gone up about 300 m south-southwest of the north gate, standing 159 metres."
+361,11015,obstructed,1116.1626924793363,702.6562415594938,127.00227170162097,"New crane reported about 350 m east-southeast of Central Square, height 420 ft."
+362,11015,obstructed,288.98418810824023,1476.0363950483006,165.71647996905492,"A tower crane has gone up about 100 m northeast of the hangar, standing 55 storeys."
+363,11015,obstructed,1573.9920683990454,604.1885090923299,138.02801359266937,Crews erected a tower crane about 200 m south of the east yard this morning; it is 46 storeys tall.
+364,11015,obstructed,1470.575041734354,1076.4988537874044,160.1485557659941,"A scaffold tower has gone up about 300 m north-northwest of the east yard, standing 160 metres."
+365,11015,obstructed,451.38932555442733,1351.2359097655885,140.9516323521036,"Heads up: chimney stack about 250 m east of the hangar, about 141 metres high."
+366,11015,obstructed,1086.0150820972483,700.4327807510446,129.36672232633566,"Heads up: telecom tower about 300 m east-southeast of Central Square, about 420 ft high."
+367,11015,obstructed,1235.277825289614,643.3459963850503,128.1360979515513,"There is now a building frame about 350 m west-southwest of the east yard, roughly 420 ft above the ground."
+368,11015,obstructed,146.59406117270012,586.9309719788987,151.6085082189523,"Heads up: lattice mast about 250 m south-southeast of the west yard, about 152 metres high."
+369,11015,obstructed,1225.7960941294991,525.9232788482141,165.89867045951448,"New tower crane reported about 350 m north-northwest of the pumping station, height 540 ft."
+370,11015,obstructed,1270.6793716442287,1240.5267801904897,163.60323107270767,"There is now a chimney stack about 200 m southwest of the water tower, roughly 55 storeys above the ground."
+371,11015,obstructed,1547.2134757764832,1266.1605850338499,132.2382848843242,"New scaffold tower reported about 200 m southeast of the water tower, height 132 metres."
+372,11015,none,615.3584154414223,1011.0249347968484,0,"New chimney stack about 300 m northwest of Central Square, height 57 metres."
+373,11015,none,714.0386072016787,937.4648409010481,0,Obstruction light out of service on the chimney stack about 150 m north-northwest of Central Square.
+374,11015,none,544.7238841034192,680.1207520347544,0,Temporary event: crowd expected about 300 m west-southwest of Central Square; no structures involved.
+375,11015,none,447.99808429206894,119.584413658297,0,"New scaffold tower about 250 m east-southeast of the depot, height 90 ft."
+376,11015,none,916.0713779668561,915.3329535267671,0,Obstruction light out of service on the scaffold tower about 150 m northeast of Central Square.
+377,11015,none,648.9306962361928,541.6442803074062,0,GNSS interference reported about 300 m south-southwest of Central Square.
+378,11015,none,451.26046183206586,1153.4404560887108,0,"A small scaffold tower was put up about 350 m southeast of the hangar, only 9 storeys tall."
+379,11015,none,1371.7599001437954,812.8848130287032,0,Obstruction light out of service on the building frame about 200 m west of the east yard.
+380,11015,none,603.7948312266716,1304.7191687563297,0,Temporary event: crowd expected about 300 m southwest of the north gate; no structures involved.
+381,11015,none,434.36611579396197,1157.8930784893378,0,"A small chimney stack was put up about 350 m southeast of the hangar, only 80 metres tall."
+382,11015,none,116.69321593703863,1057.8457351781326,0,Obstruction light out of service on the building frame about 250 m north-northeast of the west yard.
+383,11015,none,108.03975555449111,669.0281275189124,0,GNSS interference reported about 150 m south-southeast of the west yard.
+384,11016,obstructed,1038.111490638226,250.12612160940807,145.74526626700097,"New building frame reported about 300 m northeast of the south gate, height 480 ft."
+385,11016,obstructed,21.605030045339824,1315.3766783260835,135.1360061988172,"New building frame reported about 200 m west-southwest of the hangar, height 440 ft."
+386,11016,obstructed,629.966258892167,274.8680535246118,127.08494506076158,"A chimney stack has gone up about 300 m northwest of the south gate, standing 420 ft."
+387,11016,obstructed,1480.7841533285775,756.3985576711664,132.5139738480761,"Heads up: lattice mast about 100 m west-southwest of the east yard, about 133 metres high."
+388,11016,obstructed,410.0948120061803,1286.3351803225687,146.50216898108337,"There is now a lattice mast about 250 m east-southeast of the hangar, roughly 480 ft above the ground."
+389,11016,obstructed,436.6673842190668,699.4457047286719,132.822579272212,"There is now a tower crane about 400 m west-southwest of Central Square, roughly 133 metres above the ground."
+390,11016,obstructed,765.2121782334635,410.55119948440006,140.13166896400523,"A building frame has gone up about 350 m north of the south gate, standing 140 metres."
+391,11016,obstructed,439.0483635919921,348.66182765948236,163.25827329407002,"New building frame reported about 300 m east-northeast of the depot, height 540 ft."
+392,11016,obstructed,61.22963566686277,756.269090313455,146.27979505708686,"A building frame has gone up about 50 m south-southeast of the west yard, standing 49 storeys."
+393,11016,obstructed,1346.9740562083086,304.3904563651079,167.40946749997602,"A chimney stack has gone up about 100 m north-northwest of the pumping station, standing 550 ft."
+394,11016,obstructed,550.1483183922902,833.2568492854089,162.36070776592783,"New crane reported about 250 m west of Central Square, height 530 ft."
+395,11016,obstructed,532.2506603343347,911.7492930844046,153.22163399805413,"There is now a lattice mast about 300 m west-northwest of Central Square, roughly 153 metres above the ground."
+396,11016,none,71.94656034207955,1385.4315280550954,0,"A small tower crane was put up about 150 m west of the hangar, only 26 storeys tall."
+397,11016,none,1455.9850995543068,487.9081501890891,0,Obstruction light out of service on the lattice mast about 300 m north of the pumping station.
+398,11016,none,1220.8011465868587,766.5911707056817,0,Temporary event: crowd expected about 350 m west of the east yard; no structures involved.
+399,11016,none,1297.2063334567908,1413.7934445545832,0,"A small building frame was put up about 100 m west of the water tower, only 130 ft tall."
+400,11016,none,653.7005269270255,555.929813913051,0,The warning light on the tower crane about 300 m south-southwest of Central Square has failed.
+401,11016,none,28.0334823509671,587.3502081006089,0,Power outage affecting the area about 200 m south of the west yard.
+402,11016,none,15.583920204615609,414.99652551539816,0,"A small building frame was put up about 300 m northwest of the depot, only 24 storeys tall."
+403,11016,none,1090.73067628058,183.65277406000865,0,The warning light on the chimney stack about 300 m west of the pumping station has failed.
+404,11016,none,1240.100266511495,1298.1674142242878,0,Road closure about 200 m west-southwest of the water tower until further notice.
+405,11016,none,0.2808507912488878,1152.9190138200538,0,"A small tower crane was put up about 300 m southwest of the hangar, only 21 storeys tall."
+406,11016,none,653.7005269270255,555.929813913051,0,Obstruction light out of service on the telecom tower about 300 m south-southwest of Central Square.
+407,11016,none,694.7509665478316,151.88803200324196,0,GNSS interference reported about 150 m northwest of the south gate.
+408,11017,obstructed,1491.2334713006544,602.5398335964803,134.01645369600834,"New building frame reported about 200 m south-southwest of the east yard, height 134 metres."
+409,11017,obstructed,569.0720438815193,897.8547737531193,122.73304047652859,"New scaffold tower reported about 250 m west-northwest of Central Square, height 41 storeys."
+410,11017,obstructed,1098.2875389733006,91.47031823535823,155.1077261472297,"There is now a scaffold tower about 300 m east of the south gate, roughly 155 metres above the ground."
+411,11017,obstructed,981.9805670108543,628.0409816093807,151.5320628497194,"Heads up: crane about 250 m southeast of Central Square, about 152 metres high."
+412,11017,obstructed,555.1729859770285,1566.4935628665394,122.34247597694892,"Heads up: crane about 250 m west of the north gate, about 400 ft high."
+413,11017,obstructed,281.5513680042452,301.74317409872754,131.7971561433363,"A lattice mast has gone up about 150 m northeast of the depot, standing 132 metres."
+414,11017,obstructed,1313.9593525292998,460.25604540086016,157.19375075905114,"New tower crane reported about 250 m north-northwest of the pumping station, height 52 storeys."
+415,11017,obstructed,784.290505953765,93.66077720857433,158.56603891626762,"A scaffold tower has gone up about 50 m north-northwest of the south gate, standing 159 metres."
+416,11017,obstructed,787.7287465167257,776.9524005358805,124.27903439744122,"Heads up: crane right next to Central Square, about 410 ft high."
+417,11017,obstructed,1530.2183327930911,1349.8477801436707,157.71908200419506,"A crane has gone up about 150 m east-southeast of the water tower, standing 158 metres."
+418,11017,obstructed,1537.8522234655693,1104.6515854587121,140.9238119352013,Crews erected a crane about 300 m north of the east yard this morning; it is 460 ft tall.
+419,11017,obstructed,519.6185270987312,458.477457519383,168.6463811500139,"There is now a chimney stack about 400 m northeast of the depot, roughly 550 ft above the ground."
+420,11017,none,730.3201892223079,1086.259663326894,0,"A small tower crane was put up about 300 m north-northwest of Central Square, only 10 storeys tall."
+421,11017,none,806.3777966120279,986.2657865171377,0,The warning light on the building frame about 200 m north of Central Square has failed.
+422,11017,none,663.9934039640922,1023.988547129766,0,Road closure about 250 m north-northwest of Central Square until further notice.
+423,11017,none,702.6251278420318,1466.969388440034,0,"A small chimney stack was put up about 150 m southwest of the north gate, only 150 ft tall."
+424,11017,none,832.1750003732145,867.2217767576345,0,The warning light on the scaffold tower about 50 m north-northeast of Central Square has failed.
+425,11017,none,1550.6907707217238,933.7357094279163,0,Temporary event: crowd expected about 150 m north of the east yard; no structures involved.
+426,11017,none,119.43470011332647,297.4604703376544,0,"A small telecom tower was put up about 150 m northwest of the depot, only 77 metres tall."
+427,11017,none,1105.2186456427892,1260.320627817256,0,Obstruction light out of service on the chimney stack about 350 m west-southwest of the water tower.
+428,11017,none,495.3594557098095,980.1861809576494,0,GNSS interference reported about 350 m west-northwest of Central Square.
+429,11017,none,1455.498919980957,127.07347959470835,0,"A small chimney stack was put up about 100 m southeast of the pumping station, only 230 ft tall."
+430,11017,none,679.5591781398208,776.6603548462888,0,The warning light on the crane about 100 m west of Central Square has failed.
+431,11017,none,594.6087792521297,1563.1223676613602,0,Power outage affecting the area about 200 m west of the north gate.
+432,11018,obstructed,664.0131390142307,1557.0835826314365,147.87167110073273,"Heads up: telecom tower about 150 m west of the north gate, about 490 ft high."
+433,11018,obstructed,902.2966253436035,1069.5717633848642,134.07776515353927,"Heads up: chimney stack about 300 m north-northeast of Central Square, about 440 ft high."
+434,11018,obstructed,1191.0039208819067,1041.3345289288882,165.1975450734338,"New telecom tower reported about 400 m south-southwest of the water tower, height 165 metres."
+435,11018,obstructed,631.9775726415584,69.44751886039668,137.51967736239283,"There is now a scaffold tower about 150 m west of the south gate, roughly 450 ft above the ground."
+436,11018,obstructed,1393.8426736419392,389.0857797766175,127.29822144508483,"Heads up: crane about 200 m north of the pumping station, about 127 metres high."
+437,11018,obstructed,552.5234355406342,1137.2807113106612,118.4518789324538,"A scaffold tower has gone up about 400 m northwest of Central Square, standing 118 metres."
+438,11018,obstructed,43.21797978293578,744.9447349032303,126.85870397583064,"A tower crane has gone up about 50 m south of the west yard, standing 42 storeys."
+439,11018,obstructed,1461.2709116721662,1356.0190948634129,117.07505571952956,"A building frame has gone up about 100 m southeast of the water tower, standing 117 metres."
+440,11018,obstructed,354.2461404861756,699.2313497317617,130.3500255607404,"There is now a lattice mast about 300 m east-southeast of the west yard, roughly 130 metres above the ground."
+441,11018,obstructed,1221.3478888927978,1442.3856063359515,136.08962003462847,Crews erected a building frame about 200 m west-northwest of the water tower this morning; it is 45 storeys tall.
+442,11018,obstructed,1290.1508938006007,1136.3662547677086,140.9189447197153,"Heads up: tower crane about 300 m south-southwest of the water tower, about 47 storeys high."
+443,11018,obstructed,309.17310703337097,600.3886321954935,128.53294908859422,Crews erected a building frame about 350 m southeast of the west yard this morning; it is 129 metres tall.
+444,11018,none,21.143707448033133,74.29408510663293,0,"New crane about 200 m southwest of the depot, height 51 metres."
+445,11018,none,745.8027194619604,279.98420506469495,0,Obstruction light out of service on the chimney stack about 250 m north-northwest of the south gate.
+446,11018,none,467.49810146096155,973.9012047741644,0,Temporary event: crowd expected about 400 m west-northwest of Central Square; no structures involved.
+447,11018,none,729.6141150852915,1492.2045341822723,0,"A small telecom tower was put up about 100 m southwest of the north gate, only 140 ft tall."
+448,11018,none,984.9673404931762,339.02079563244314,0,The warning light on the crane about 350 m north-northeast of the south gate has failed.
+449,11018,none,809.3474979540982,1172.2416106422447,0,GNSS interference reported about 350 m north of Central Square.
+450,11018,none,1026.4173572583,336.1815759915954,0,"New scaffold tower about 350 m northeast of the south gate, height 110 ft."
+451,11018,none,1570.9079816848482,637.1726180804627,0,The warning light on the lattice mast about 150 m south of the east yard has failed.
+452,11018,none,1401.6531421736622,1139.4180559183133,0,GNSS interference reported about 250 m south of the water tower.
+453,11018,none,1564.2854849379542,880.3357266214985,0,"A small tower crane was put up about 100 m north of the east yard, only 66 metres tall."
+454,11018,none,58.35399767094973,858.8014835934059,0,The warning light on the lattice mast about 50 m north of the west yard has failed.
+455,11018,none,1453.6404435032553,424.30670486211176,0,Power outage affecting the area about 250 m north-northeast of the pumping station.
+456,11019,obstructed,149.43102398628588,1452.443314771792,156.21341817335565,"A scaffold tower has gone up about 50 m northwest of the hangar, standing 510 ft."
+457,11019,obstructed,1283.0390365436126,653.7111698585724,136.90529412462902,Crews erected a telecom tower about 300 m west-southwest of the east yard this morning; it is 137 metres tall.
+458,11019,obstructed,1496.9270421718588,620.6397521808349,133.7763413035442,"Heads up: building frame about 200 m south-southwest of the east yard, about 134 metres high."
+459,11019,obstructed,1352.0651773458076,1246.5087783081747,156.55406479938802,Crews erected a crane about 150 m south-southwest of the water tower this morning; it is 52 storeys tall.
+460,11019,obstructed,776.0152857020195,580.1868131192524,169.79856191167593,Crews erected a lattice mast about 200 m south of Central Square this morning; it is 560 ft tall.
+461,11019,obstructed,642.1639746957967,271.95286603774707,115.21935832543569,"New building frame reported about 250 m northwest of the south gate, height 380 ft."
+462,11019,obstructed,346.0188611457688,289.58909032086524,117.0240122102182,Crews erected a building frame about 150 m east-northeast of the depot this morning; it is 380 ft tall.
+463,11019,obstructed,414.84882019882843,967.2338047783778,138.67545137609847,Crews erected a tower crane about 400 m east-northeast of the west yard this morning; it is 139 metres tall.
+464,11019,obstructed,1249.851163364811,466.5389694603682,137.87450164712726,"There is now a lattice mast about 300 m north-northwest of the pumping station, roughly 450 ft above the ground."
+465,11019,obstructed,980.7290563804322,1389.6402670623881,141.6729359963563,Crews erected a scaffold tower about 250 m southeast of the north gate this morning; it is 142 metres tall.
+466,11019,obstructed,1198.1431154827428,758.303954191191,117.61018765737222,"Heads up: scaffold tower about 350 m west of the east yard, about 390 ft high."
+467,11019,obstructed,1444.9300342826475,644.4435985156578,137.20391514400166,"New chimney stack reported about 200 m southwest of the east yard, height 450 ft."
+468,11019,none,913.3646067303557,909.7276064717462,0,"A small crane was put up about 150 m northeast of Central Square, only 250 ft tall."
+469,11019,none,1423.0846408612645,1020.9020735547638,0,The warning light on the crane about 250 m north-northwest of the east yard has failed.
+470,11019,none,1383.4682695049753,119.16305061692505,0,GNSS interference reported about 100 m south-southwest of the pumping station.
+471,11019,none,1027.6808313828328,1310.763555982886,0,"New lattice mast about 350 m southeast of the north gate, height 23 storeys."
+472,11019,none,1151.26590587159,301.19602257525935,0,Obstruction light out of service on the building frame about 250 m west-northwest of the pumping station.
+473,11019,none,1503.7931221338351,1374.7437846386708,0,Road closure about 100 m east-southeast of the water tower until further notice.
+474,11019,none,1140.6660145585572,1115.2074947064282,0,"A small tower crane was put up about 400 m southwest of the water tower, only 130 ft tall."
+475,11019,none,976.931305973909,12.984790103514143,0,Obstruction light out of service on the chimney stack about 200 m east-southeast of the south gate.
+476,11019,none,1154.8716575455164,1012.8615418869676,0,Temporary event: crowd expected about 400 m east-northeast of Central Square; no structures involved.
+477,11019,none,394.30887390436186,992.094239762095,0,"A small lattice mast was put up about 400 m east-northeast of the west yard, only 26 storeys tall."
+478,11019,none,1053.7883766347902,444.0764013757683,0,Obstruction light out of service on the telecom tower about 400 m northwest of the pumping station.
+479,11019,none,1550.0669465219692,1012.3106772069618,0,Temporary event: crowd expected about 200 m north of the east yard; no structures involved.
+480,11020,obstructed,183.07714646363405,665.099910343891,145.1042299319443,"There is now a chimney stack about 200 m southeast of the west yard, roughly 48 storeys above the ground."
+481,11020,obstructed,1496.3530681164168,35.58270269605224,158.87274725082813,"Heads up: telecom tower about 200 m south-southeast of the pumping station, about 159 metres high."
+482,11020,obstructed,1221.6805178122563,1085.5768441282753,115.04030577183968,Crews erected a tower crane about 350 m south-southwest of the water tower this morning; it is 38 storeys tall.
+483,11020,obstructed,664.7141988395668,726.5588273810453,158.40587923727034,"There is now a chimney stack about 150 m west-southwest of Central Square, roughly 520 ft above the ground."
+484,11020,obstructed,541.3971087902737,1208.195363808479,144.63774377193036,"Heads up: lattice mast about 400 m east-southeast of the hangar, about 48 storeys high."
+485,11020,obstructed,658.1549115656211,1333.9853985615377,129.96226478792093,Crews erected a chimney stack about 250 m south-southwest of the north gate this morning; it is 43 storeys tall.
+486,11020,obstructed,451.8284622199504,743.3699163984619,150.96621300724837,Crews erected a tower crane about 350 m west of Central Square this morning; it is 50 storeys tall.
+487,11020,obstructed,745.3200787183091,278.56826708111413,162.87855082400588,"Heads up: tower crane about 250 m north-northwest of the south gate, about 530 ft high."
+488,11020,obstructed,919.9803550932046,998.1949795202509,121.19227692715245,"A crane has gone up about 250 m north-northeast of Central Square, standing 121 metres."
+489,11020,obstructed,1222.7930487796827,127.14604546895299,133.25698956167355,"New tower crane reported about 200 m west-southwest of the pumping station, height 133 metres."
+490,11020,obstructed,326.8332738041652,1227.2382631978712,156.3110889840696,"A scaffold tower has gone up about 200 m southeast of the hangar, standing 510 ft."
+491,11020,obstructed,723.939433012217,363.86848668810853,168.59219851127645,"There is now a chimney stack about 300 m north-northwest of the south gate, roughly 169 metres above the ground."
+492,11020,none,495.71040534172505,930.2614649577185,0,"New telecom tower about 350 m west-northwest of Central Square, height 200 ft."
+493,11020,none,827.5063605181427,805.1798589038535,0,Obstruction light out of service on the building frame right next to Central Square.
+494,11020,none,1002.8278452406159,871.0813463585678,0,Road closure about 200 m east-northeast of Central Square until further notice.
+495,11020,none,773.5246462680692,444.76208438569563,0,"New chimney stack about 350 m south of Central Square, height 110 ft."
+496,11020,none,327.6404226609309,238.0247548517051,0,The warning light on the scaffold tower about 150 m east-northeast of the depot has failed.
+497,11020,none,7.876581840837282,672.646738067456,0,Road closure about 150 m south-southwest of the west yard until further notice.
+498,11020,none,1313.9139724757667,1341.2110032466232,0,"A small tower crane was put up about 100 m southwest of the water tower, only 63 metres tall."
+499,11020,none,180.1073521722671,53.92280763739894,0,The warning light on the tower crane about 150 m south of the depot has failed.
+500,11020,none,1317.1654598125563,846.3891270468853,0,Temporary event: crowd expected about 250 m west-northwest of the east yard; no structures involved.
+501,11020,none,1057.466136471969,240.1170534026008,0,"A small building frame was put up about 300 m northeast of the south gate, only 76 metres tall."
+502,11020,none,327.6404226609309,238.0247548517051,0,The warning light on the scaffold tower about 150 m east-northeast of the depot has failed.
+503,11020,none,841.0539786486032,1073.567198824962,0,GNSS interference reported about 300 m north of Central Square.
+504,11021,obstructed,664.8481798455517,98.86681584899418,117.35233889857328,"New crane reported about 150 m west-northwest of the south gate, height 380 ft."
+505,11021,obstructed,1595.2047912799658,648.8980075448915,159.50421993687445,"A building frame has gone up about 150 m south-southeast of the east yard, standing 160 metres."
+506,11021,obstructed,122.29355954106768,1082.8496495999696,165.50096436920143,"New tower crane reported about 300 m north-northeast of the west yard, height 55 storeys."
+507,11021,obstructed,608.7389944578529,29.707500044181145,117.12694336300649,"A crane has gone up about 200 m west of the south gate, standing 117 metres."
+508,11021,obstructed,452.2006967250327,1229.9606552497414,164.5308026282468,"New tower crane reported about 300 m southeast of the hangar, height 55 storeys."
+509,11021,obstructed,897.8478993375975,32.349686479627415,149.26413020397985,"New scaffold tower reported about 100 m east of the south gate, height 490 ft."
+510,11021,obstructed,537.8500752271766,1121.2024397131627,116.03095340702389,"A building frame has gone up about 400 m northwest of Central Square, standing 380 ft."
+511,11021,obstructed,766.4935801715009,1335.4880900519117,165.1888978402996,"Heads up: lattice mast about 200 m south of the north gate, about 540 ft high."
+512,11021,obstructed,1000.5990859095091,1007.1749606209229,140.46105293415164,"There is now a scaffold tower about 300 m northeast of Central Square, roughly 140 metres above the ground."
+513,11021,obstructed,487.7173350254127,1221.7111092552293,141.69437173657866,"There is now a crane about 350 m east-southeast of the hangar, roughly 460 ft above the ground."
+514,11021,obstructed,1403.9410436513942,1430.7071945815442,138.69172745346592,"Heads up: building frame right next to the water tower, about 139 metres high."
+515,11021,obstructed,625.6504000783423,1563.1339953979286,161.40893064268874,"A building frame has gone up about 150 m west of the north gate, standing 54 storeys."
+516,11021,none,451.27181094585467,1306.2978771706087,0,"A small chimney stack was put up about 250 m east-southeast of the hangar, only 72 metres tall."
+517,11021,none,275.8595135108818,1228.5400581891865,0,Obstruction light out of service on the crane about 200 m south-southeast of the hangar.
+518,11021,none,1326.5437602805519,925.3482076946018,0,Temporary event: crowd expected about 250 m west-northwest of the east yard; no structures involved.
+519,11021,none,744.6843941170424,934.456953322813,0,"New telecom tower about 150 m north-northwest of Central Square, height 190 ft."
+520,11021,none,346.6660437085906,888.9631069504386,0,The warning light on the lattice mast about 300 m east-northeast of the west yard has failed.
+521,11021,none,1054.29980227017,577.7003047731384,0,Road closure about 350 m southeast of Central Square until further notice.
+522,11021,none,966.5361003307545,1363.6449732988074,0,"A small crane was put up about 250 m southeast of the north gate, only 30 metres tall."
+523,11021,none,1085.026349999272,1051.1657710839481,0,Obstruction light out of service on the tower crane about 400 m northeast of Central Square.
+524,11021,none,489.87920690548634,354.84175950189626,0,Power outage affecting the area about 350 m east-northeast of the depot.
+525,11021,none,439.16645286848814,1164.1809038309211,0,"New tower crane about 350 m southeast of the hangar, height 190 ft."
+526,11021,none,275.31963939467107,1596.1689121176112,0,The warning light on the crane about 200 m north-northeast of the hangar has failed.
+527,11021,none,990.6033720093909,1592.2691341943173,0,Power outage affecting the area about 200 m east-northeast of the north gate.
+528,11022,obstructed,899.0442346177404,1083.2870838724189,135.6932872914926,"A tower crane has gone up about 300 m north-northeast of Central Square, standing 136 metres."
+529,11022,obstructed,947.9061108819396,1175.0512140259887,156.7730500403079,"A lattice mast has gone up about 400 m south-southeast of the north gate, standing 510 ft."
+530,11022,obstructed,856.398985379001,1328.9767785234958,140.75529165322172,"New lattice mast reported about 250 m south-southeast of the north gate, height 141 metres."
+531,11022,obstructed,1405.7554535512038,1139.6387827740461,130.6097181278643,"Heads up: tower crane about 250 m south of the water tower, about 131 metres high."
+532,11022,obstructed,974.321716508591,292.9336898573343,169.4127239470699,"Heads up: telecom tower about 300 m northeast of the south gate, about 56 storeys high."
+533,11022,obstructed,616.7839890037804,1473.8307944524279,169.7822806274859,"New crane reported about 200 m west-southwest of the north gate, height 57 storeys."
+534,11022,obstructed,277.7864850665493,954.3086410287184,141.34517715022082,Crews erected a tower crane about 300 m northeast of the west yard this morning; it is 141 metres tall.
+535,11022,obstructed,6.697093373307617,264.28126356675267,127.15814600562611,"There is now a telecom tower about 200 m west-northwest of the depot, roughly 420 ft above the ground."
+536,11022,obstructed,1331.7138406107058,740.7928869012708,169.07623175066016,"There is now a lattice mast about 250 m west-southwest of the east yard, roughly 56 storeys above the ground."
+537,11022,obstructed,1515.208179293904,994.3641340181861,169.39695425784186,"New building frame reported about 200 m north of the east yard, height 169 metres."
+538,11022,obstructed,1595.7957903285776,728.2449349595438,156.8232964443552,"Heads up: scaffold tower about 100 m south-southeast of the east yard, about 510 ft high."
+539,11022,obstructed,944.3385259532114,1081.6730822116115,140.26403257717828,"Heads up: chimney stack about 300 m north-northeast of Central Square, about 140 metres high."
+540,11022,none,626.999994429154,183.24972500834562,0,"A small building frame was put up about 200 m northwest of the south gate, only 42 metres tall."
+541,11022,none,326.3137133426147,1443.5994055519639,0,The warning light on the scaffold tower about 150 m east-northeast of the hangar has failed.
+542,11022,none,1584.5723931942746,1303.0332849174163,0,Road closure about 200 m east-southeast of the water tower until further notice.
+543,11022,none,251.77587559154517,74.27409619717125,0,"A small building frame was put up about 150 m south-southeast of the depot, only 210 ft tall."
+544,11022,none,429.29926162789815,372.71057801283723,0,The warning light on the scaffold tower about 300 m northeast of the depot has failed.
+545,11022,none,141.7219118179391,897.4522567229634,0,Temporary event: crowd expected about 150 m northeast of the west yard; no structures involved.
+546,11022,none,434.6426897490572,294.1266844614852,0,"A small lattice mast was put up about 250 m east-northeast of the depot, only 25 storeys tall."
+547,11022,none,210.9798429851855,1385.1712020528712,0,The warning light on the building frame right next to the hangar has failed.
+548,11022,none,73.89218411876203,1388.0686963186029,0,Road closure about 150 m west of the hangar until further notice.
+549,11022,none,374.8198622446122,758.8392293816643,0,"A small tower crane was put up about 350 m east of the west yard, only 54 metres tall."
+550,11022,none,895.8638226035429,878.6204163782963,0,Obstruction light out of service on the building frame about 100 m northeast of Central Square.
+551,11022,none,186.45592493833584,1422.774348949191,0,Power outage affecting the area right next to the hangar.
+552,11023,obstructed,1208.0364957414836,829.1554739998913,163.61060377357427,"A lattice mast has gone up about 350 m west of the east yard, standing 540 ft."
+553,11023,obstructed,1430.5506553964856,77.31473015833039,143.64112082689616,"Heads up: crane about 150 m south-southeast of the pumping station, about 144 metres high."
+554,11023,obstructed,817.9886443399956,156.4698508605888,136.25453252613147,"There is now a scaffold tower about 100 m north of the south gate, roughly 136 metres above the ground."
+555,11023,obstructed,293.49900212898666,329.92559655272214,120.91487704809425,"A crane has gone up about 150 m northeast of the depot, standing 40 storeys."
+556,11023,obstructed,343.1870018707773,932.3559461304566,116.5186883837869,"There is now a chimney stack about 300 m east-northeast of the west yard, roughly 380 ft above the ground."
+557,11023,obstructed,277.73958801061127,1571.8413824132836,132.36364613697333,"There is now a lattice mast about 200 m north-northeast of the hangar, roughly 430 ft above the ground."
+558,11023,obstructed,655.60450707297,788.6636921869995,119.77034426379862,"Heads up: lattice mast about 150 m west of Central Square, about 120 metres high."
+559,11023,obstructed,190.64617968319942,1292.867133113329,168.61580347995317,"Heads up: scaffold tower about 100 m south of the hangar, about 169 metres high."
+560,11023,obstructed,909.9044098472287,691.3449154157731,118.1197017222277,"Heads up: scaffold tower about 150 m southeast of Central Square, about 390 ft high."
+561,11023,obstructed,518.6270828870471,1137.70487668444,144.8901288982797,"There is now a lattice mast about 400 m southeast of the hangar, roughly 145 metres above the ground."
+562,11023,obstructed,670.9269013472712,456.52790507197346,134.3113845141799,"A chimney stack has gone up about 350 m south-southwest of Central Square, standing 440 ft."
+563,11023,obstructed,1357.8194131986518,1002.676243699945,118.38835617399604,"There is now a tower crane about 300 m northwest of the east yard, roughly 39 storeys above the ground."
+564,11023,none,870.9997720905178,61.35086131482659,0,"A small telecom tower was put up about 50 m east of the south gate, only 37 metres tall."
+565,11023,none,1545.1156643422607,1214.4405985101628,0,Obstruction light out of service on the chimney stack about 250 m southeast of the water tower.
+566,11023,none,1583.0827736160816,270.9268699427083,0,Power outage affecting the area about 200 m east-northeast of the pumping station.
+567,11023,none,467.11737981300985,630.8334367310524,0,"New tower crane about 350 m west-southwest of Central Square, height 200 ft."
+568,11023,none,166.9613397332913,934.9319038930048,0,The warning light on the building frame about 200 m northeast of the west yard has failed.
+569,11023,none,1573.709330678621,1491.8427001129512,0,Road closure about 200 m east-northeast of the water tower until further notice.
+570,11023,none,533.8039037164801,1534.3549100980945,0,"A small scaffold tower was put up about 250 m west of the north gate, only 72 metres tall."
+571,11023,none,1292.3025133568087,1459.4962822977184,0,Obstruction light out of service on the scaffold tower about 100 m west-northwest of the water tower.
+572,11023,none,652.4523662452218,38.68739823245999,0,GNSS interference reported about 150 m west of the south gate.
+573,11023,none,992.3569920676355,201.75258033130046,0,"New building frame about 250 m northeast of the south gate, height 56 metres."
+574,11023,none,700.0251050223359,730.8802447734189,0,Obstruction light out of service on the crane about 100 m southwest of Central Square.
+575,11023,none,1380.9364551817396,1166.254567725396,0,GNSS interference reported about 250 m south of the water tower.
+576,11024,obstructed,512.2848702609878,831.8312064990765,116.08796401969117,"A scaffold tower has gone up about 300 m west of Central Square, standing 380 ft."
+577,11024,obstructed,360.7015824649558,630.292799938747,132.19665110769034,"A chimney stack has gone up about 350 m east-southeast of the west yard, standing 132 metres."
+578,11024,obstructed,754.2366916907881,606.4008474898667,162.6927695088002,"New tower crane reported about 200 m south-southwest of Central Square, height 530 ft."
+579,11024,obstructed,1549.0509346638062,229.90209237652567,130.55698122881614,"A telecom tower has gone up about 150 m east-northeast of the pumping station, standing 131 metres."
+580,11024,obstructed,1520.5897853081278,1061.4243236966702,145.8739778310652,"A crane has gone up about 250 m north of the east yard, standing 146 metres."
+581,11024,obstructed,1591.5420686727243,1466.6061854612658,132.99529986665067,"A crane has gone up about 200 m east-northeast of the water tower, standing 44 storeys."
+582,11024,obstructed,492.0755296052434,970.9050017873078,158.80924823237245,"There is now a scaffold tower about 350 m west-northwest of Central Square, roughly 159 metres above the ground."
+583,11024,obstructed,924.0492217664494,1240.883998371779,157.45073805978217,"A lattice mast has gone up about 350 m south-southeast of the north gate, standing 52 storeys."
+584,11024,obstructed,897.2710595477811,1200.173924933217,149.01896474458854,"Heads up: crane about 350 m south-southeast of the north gate, about 50 storeys high."
+585,11024,obstructed,935.6521818566026,46.7469486118933,121.65261242303367,"New building frame reported about 150 m east of the south gate, height 122 metres."
+586,11024,obstructed,4.2774145283996035,687.3338588168723,135.66049293006716,"New crane reported about 100 m south-southwest of the west yard, height 45 storeys."
+587,11024,obstructed,1193.9825498552032,700.8110152979068,148.1213114280229,"Heads up: lattice mast about 350 m west-southwest of the east yard, about 490 ft high."
+588,11024,none,867.4783138896915,748.5308344504434,0,"New tower crane about 100 m southeast of Central Square, height 52 metres."
+589,11024,none,883.4274615930614,859.673041993735,0,The warning light on the chimney stack about 100 m northeast of Central Square has failed.
+590,11024,none,1584.9660075155068,719.8514262564222,0,Power outage affecting the area about 100 m south-southeast of the east yard.
+591,11024,none,1289.9525467472192,160.64757662155262,0,"A small telecom tower was put up about 100 m west-southwest of the pumping station, only 74 metres tall."
+592,11024,none,883.4274615930614,859.673041993735,0,The warning light on the crane about 100 m northeast of Central Square has failed.
+593,11024,none,928.217829465836,563.5714659683923,0,Temporary event: crowd expected about 250 m south-southeast of Central Square; no structures involved.
+594,11024,none,58.58926745888304,1178.7688726786955,0,"New tower crane about 250 m south-southwest of the hangar, height 16 storeys."
+595,11024,none,915.2302919764958,1111.2674621162087,0,The warning light on the chimney stack about 350 m north-northeast of Central Square has failed.
+596,11024,none,357.13116955262814,106.23713509868526,0,Temporary event: crowd expected about 200 m east-southeast of the depot; no structures involved.
+597,11024,none,461.20458755563726,1339.154391501912,0,"New chimney stack about 250 m east-southeast of the hangar, height 46 metres."
+598,11024,none,1287.6006661642414,691.7403237147678,0,Obstruction light out of service on the tower crane about 300 m west-southwest of the east yard.
+599,11024,none,446.3758547320152,89.46006344260678,0,Road closure about 250 m east-southeast of the depot until further notice.
+600,11025,obstructed,1415.0054384823459,988.8755710783034,116.57877871719428,"A lattice mast has gone up about 250 m northwest of the east yard, standing 39 storeys."
+601,11025,obstructed,1068.4226647118173,280.5263805456276,127.43471366725689,Crews erected a tower crane about 350 m west-northwest of the pumping station this morning; it is 127 metres tall.
+602,11025,obstructed,1405.4280050108182,1561.3673167874845,137.9306648913896,Crews erected a lattice mast about 150 m north of the water tower this morning; it is 138 metres tall.
+603,11025,obstructed,606.2526151253453,1216.6757195704363,125.38422146740562,"There is now a crane about 400 m south-southwest of the north gate, roughly 125 metres above the ground."
+604,11025,obstructed,40.086618033818056,980.3695473223128,162.7938623721996,"A building frame has gone up about 200 m north of the west yard, standing 163 metres."
+605,11025,obstructed,1065.2601825097913,515.6411111443251,135.04271919942752,Crews erected a tower crane about 400 m southeast of Central Square this morning; it is 440 ft tall.
+606,11025,obstructed,815.0231352891533,1590.0276402140714,143.69092571283943,"A building frame has gone up about 50 m north-northeast of the north gate, standing 144 metres."
+607,11025,obstructed,836.5293866996575,1448.3818895112645,152.2321336778804,"There is now a tower crane about 100 m south-southeast of the north gate, roughly 152 metres above the ground."
+608,11025,obstructed,526.0264226247358,139.41524721183765,135.13591296381142,"New telecom tower reported about 300 m west-northwest of the south gate, height 135 metres."
+609,11025,obstructed,1003.5516812861772,1408.9423500008575,117.150802232545,"New tower crane reported about 250 m southeast of the north gate, height 380 ft."
+610,11025,obstructed,7.415318245234559,1331.6232742660122,115.39560272123413,"A crane has gone up about 200 m west-southwest of the hangar, standing 380 ft."
+611,11025,obstructed,1556.6449942539434,1226.6712664020536,144.36369341870522,"There is now a lattice mast about 250 m southeast of the water tower, roughly 470 ft above the ground."
+612,11025,none,431.6064041052392,253.99149124972917,0,"New lattice mast about 250 m east-northeast of the depot, height 35 metres."
+613,11025,none,1184.8443148989568,1060.7405412766716,0,Obstruction light out of service on the telecom tower about 400 m south-southwest of the water tower.
+614,11025,none,1462.4394226016732,176.618921123592,0,GNSS interference reported about 50 m east-southeast of the pumping station.
+615,11025,none,1141.7386862843096,731.0461070228641,0,"A small building frame was put up about 350 m east-southeast of Central Square, only 51 metres tall."
+616,11025,none,1089.102069971515,668.8484232058136,0,The warning light on the tower crane about 300 m east-southeast of Central Square has failed.
+617,11025,none,1426.69729682219,20.29501026011964,0,GNSS interference reported about 200 m south of the pumping station.
+618,11025,none,904.713560740503,721.503301791011,0,"A small lattice mast was put up about 150 m southeast of Central Square, only 52 metres tall."
+619,11025,none,1131.4399437474383,53.74257785326613,0,The warning light on the tower crane about 300 m west-southwest of the pumping station has failed.
+620,11025,none,100.71646687876523,1312.5417593196894,0,Road closure about 150 m southwest of the hangar until further notice.
+621,11025,none,1387.2691949789466,481.9670410929987,0,"New building frame about 300 m north of the pumping station, height 72 metres."
+622,11025,none,1118.120874555953,1126.8570103220318,0,Obstruction light out of service on the crane about 400 m southwest of the water tower.
+623,11025,none,509.2673245519018,817.5519651916167,0,Power outage affecting the area about 300 m west of Central Square.
+624,11026,obstructed,571.259486060317,1566.0769723724256,116.92894771592789,Crews erected a tower crane about 250 m west of the north gate this morning; it is 39 storeys tall.
+625,11026,obstructed,1576.8758233699255,1291.4240766639148,166.3454636685048,"New tower crane reported about 200 m east-southeast of the water tower, height 166 metres."
+626,11026,obstructed,401.9132088654283,1104.7181439462831,149.6204783989983,Crews erected a telecom tower about 350 m southeast of the hangar this morning; it is 490 ft tall.
+627,11026,obstructed,917.9473328772553,1227.2011992523346,132.30861936280294,"New lattice mast reported about 350 m south-southeast of the north gate, height 132 metres."
+628,11026,obstructed,676.7367225010753,948.5660282894047,124.62786785961502,"A chimney stack has gone up about 200 m northwest of Central Square, standing 125 metres."
+629,11026,obstructed,744.298376797561,409.10494459255665,154.6501326953661,"Heads up: building frame about 350 m north of the south gate, about 52 storeys high."
+630,11026,obstructed,613.1058770478413,613.0548084644728,153.14918416806157,"Heads up: lattice mast about 250 m southwest of Central Square, about 500 ft high."
+631,11026,obstructed,304.90543208214797,1186.1537587339587,148.59110906908057,"There is now a telecom tower about 250 m south-southeast of the hangar, roughly 149 metres above the ground."
+632,11026,obstructed,415.23854965302627,972.101146130802,134.8580040940372,"New building frame reported about 400 m east-northeast of the west yard, height 440 ft."
+633,11026,obstructed,342.7673732343768,153.90408934321977,116.85384134239062,"A chimney stack has gone up about 150 m east-southeast of the depot, standing 117 metres."
+634,11026,obstructed,1256.167942690809,735.0538903762848,158.97122228659688,"There is now a telecom tower about 300 m west-southwest of the east yard, roughly 159 metres above the ground."
+635,11026,obstructed,486.00571816863686,1263.8364017198962,128.9246680139988,"New building frame reported about 300 m east-southeast of the hangar, height 129 metres."
+636,11026,none,786.6708684777965,252.21091863095992,0,"New scaffold tower about 200 m north of the south gate, height 41 metres."
+637,11026,none,1453.7444534342242,985.3532828628786,0,Obstruction light out of service on the telecom tower about 200 m north-northwest of the east yard.
+638,11026,none,319.38133625232757,592.5445969845658,0,GNSS interference reported about 350 m southeast of the west yard.
+639,11026,none,1257.96255554264,270.33174243452595,0,"A small lattice mast was put up about 150 m west-northwest of the pumping station, only 190 ft tall."
+640,11026,none,117.98890549361917,393.03613000777915,0,Obstruction light out of service on the crane about 200 m north-northwest of the depot.
+641,11026,none,844.614784253005,1471.9837383208596,0,GNSS interference reported about 100 m south-southeast of the north gate.
+642,11026,none,1229.8910638484033,1307.1829999745892,0,"New lattice mast about 200 m west-southwest of the water tower, height 160 ft."
+643,11026,none,117.98890549361917,393.03613000777915,0,Obstruction light out of service on the telecom tower about 200 m north-northwest of the depot.
+644,11026,none,1331.9494115522994,1487.062308316252,0,GNSS interference reported about 100 m northwest of the water tower.
+645,11026,none,283.9417287860927,1107.7843463822778,0,"New scaffold tower about 300 m south-southeast of the hangar, height 24 storeys."
+646,11026,none,28.554122769245538,1231.0670111958232,0,The warning light on the crane about 250 m southwest of the hangar has failed.
+647,11026,none,662.1190361207445,1032.9670973873651,0,Road closure about 250 m north-northwest of Central Square until further notice.
+648,11027,obstructed,774.3904605109915,1183.8395144444985,137.8901705613033,"There is now a crane about 350 m south of the north gate, roughly 46 storeys above the ground."
+649,11027,obstructed,313.8262323052759,1453.6843735197895,120.34957991025918,"A building frame has gone up about 150 m east-northeast of the hangar, standing 120 metres."
+650,11027,obstructed,633.3013208492085,863.1664543505154,132.54743355024885,"New building frame reported about 200 m west-northwest of Central Square, height 430 ft."
+651,11027,obstructed,1192.7273897329017,1331.6230967449253,148.82259115514307,"There is now a crane about 200 m west-southwest of the water tower, roughly 490 ft above the ground."
+652,11027,obstructed,874.6673895338922,1232.0142398046285,137.84295548039046,Crews erected a telecom tower about 350 m south-southeast of the north gate this morning; it is 450 ft tall.
+653,11027,obstructed,911.7620364120901,603.4037499527392,118.3100723908572,"Heads up: tower crane about 250 m south-southeast of Central Square, about 390 ft high."
+654,11027,obstructed,457.9754921106673,275.6304214072761,159.032703333375,"Heads up: building frame about 250 m east-northeast of the depot, about 159 metres high."
+655,11027,obstructed,618.6893440150106,176.75694514829007,144.01512210841346,"There is now a telecom tower about 200 m northwest of the south gate, roughly 144 metres above the ground."
+656,11027,obstructed,1398.5557097980557,820.7984366532905,153.900062873244,Crews erected a scaffold tower about 150 m west of the east yard this morning; it is 154 metres tall.
+657,11027,obstructed,125.71447328118701,1561.411715918872,140.1581569240152,"There is now a chimney stack about 200 m north-northwest of the hangar, roughly 140 metres above the ground."
+658,11027,obstructed,969.3797939047462,1439.7126427229177,145.62387079931628,"There is now a scaffold tower about 200 m east-southeast of the north gate, roughly 146 metres above the ground."
+659,11027,obstructed,278.0728805692336,109.65148626718229,153.02397224785273,"New scaffold tower reported about 100 m southeast of the depot, height 51 storeys."
+660,11027,none,1452.4014399299213,135.8994103302532,0,"New crane about 100 m southeast of the pumping station, height 180 ft."
+661,11027,none,1145.023228572234,919.3825172327561,0,Obstruction light out of service on the crane about 350 m east-northeast of Central Square.
+662,11027,none,1354.9739279089395,1007.555097956052,0,Temporary event: crowd expected about 300 m northwest of the east yard; no structures involved.
+663,11027,none,1347.706690870545,1451.050447917879,0,"New lattice mast about 50 m northwest of the water tower, height 12 storeys."
+664,11027,none,316.7765504292891,923.6331414316771,0,Obstruction light out of service on the chimney stack about 300 m east-northeast of the west yard.
+665,11027,none,348.2979236676348,586.6343698480183,0,GNSS interference reported about 350 m southeast of the west yard.
+666,11027,none,912.8273681470855,1201.835425455274,0,"New scaffold tower about 350 m south-southeast of the north gate, height 120 ft."
+667,11027,none,1554.6756943895846,947.4518778077993,0,Obstruction light out of service on the lattice mast about 150 m north of the east yard.
+668,11027,none,45.17667305878419,1588.3897780678042,0,Temporary event: crowd expected about 250 m northwest of the hangar; no structures involved.
+669,11027,none,1243.5555096342655,1490.87290367105,0,"A small tower crane was put up about 200 m west-northwest of the water tower, only 180 ft tall."
+670,11027,none,1145.023228572234,919.3825172327561,0,Obstruction light out of service on the chimney stack about 350 m east-northeast of Central Square.
+671,11027,none,325.03453692607883,463.2906810113159,0,Temporary event: crowd expected about 300 m north-northeast of the depot; no structures involved.
+672,11028,obstructed,1221.9232275667232,1397.1557919611325,141.52074036366665,Crews erected a building frame about 200 m west of the water tower this morning; it is 460 ft tall.
+673,11028,obstructed,952.4234490000911,610.6539762626875,165.63544264413198,"Heads up: crane about 250 m southeast of Central Square, about 55 storeys high."
+674,11028,obstructed,547.0153614805503,1586.5388198827332,160.4752943943483,"New tower crane reported about 250 m west of the north gate, height 530 ft."
+675,11028,obstructed,1151.4731633344993,11.617956646535,122.95920461784932,"New building frame reported about 300 m southwest of the pumping station, height 123 metres."
+676,11028,obstructed,199.39935978751092,371.49310898374176,161.14924608858655,"There is now a building frame about 150 m north of the depot, roughly 530 ft above the ground."
+677,11028,obstructed,476.2947646715256,199.83911063580192,133.10851994130374,"A tower crane has gone up about 300 m east of the depot, standing 44 storeys."
+678,11028,obstructed,371.1397140939642,1121.9974980472998,153.7135408405336,"Heads up: tower crane about 350 m south-southeast of the hangar, about 500 ft high."
+679,11028,obstructed,238.4910737774975,627.6621180582183,166.6271114444645,"Heads up: tower crane about 250 m southeast of the west yard, about 167 metres high."
+680,11028,obstructed,423.6944567141423,615.9025211005877,162.0618109099022,"There is now a crane about 400 m east-southeast of the west yard, roughly 162 metres above the ground."
+681,11028,obstructed,1371.8804431090848,9.358739139840822,138.2732969695959,"There is now a crane about 200 m south of the pumping station, roughly 450 ft above the ground."
+682,11028,obstructed,76.55058696201351,1431.8310299442521,118.98164938692345,"Heads up: tower crane about 150 m west-northwest of the hangar, about 119 metres high."
+683,11028,obstructed,273.2208864094833,1549.1187908474733,144.3831387601173,Crews erected a telecom tower about 150 m north-northeast of the hangar this morning; it is 48 storeys tall.
+684,11028,none,1398.1394553226753,686.6944490953687,0,"A small tower crane was put up about 200 m southwest of the east yard, only 47 metres tall."
+685,11028,none,652.9839238528506,780.9173555170995,0,The warning light on the scaffold tower about 150 m west of Central Square has failed.
+686,11028,none,675.6068258012547,586.5550243067136,0,Road closure about 250 m south-southwest of Central Square until further notice.
+687,11028,none,1464.0419597435302,204.68741199609272,0,"New tower crane about 50 m east of the pumping station, height 25 storeys."
+688,11028,none,1151.3910319738245,946.3081580275409,0,The warning light on the crane about 400 m east-northeast of Central Square has failed.
+689,11028,none,376.36733274721144,460.4508734764124,0,Power outage affecting the area about 300 m northeast of the depot.
+690,11028,none,592.4979932366572,1263.134355379321,0,"A small lattice mast was put up about 350 m southwest of the north gate, only 220 ft tall."
+691,11028,none,771.131302748816,1179.4360100281358,0,Obstruction light out of service on the building frame about 350 m south of the north gate.
+692,11028,none,1149.9329148224324,898.933424640574,0,Road closure about 350 m east-northeast of Central Square until further notice.
+693,11028,none,425.92062133972723,357.3542523555869,0,"New tower crane about 300 m northeast of the depot, height 11 storeys."
+694,11028,none,1151.3910319738245,946.3081580275409,0,Obstruction light out of service on the crane about 400 m east-northeast of Central Square.
+695,11028,none,1293.9841297530852,969.5319576248673,0,Road closure about 300 m west-northwest of the east yard until further notice.
+696,11029,obstructed,1596.5793044697637,1312.2308732225538,148.5027696765195,"Heads up: building frame about 200 m east-southeast of the water tower, about 149 metres high."
+697,11029,obstructed,1048.8013876197892,1233.7608722675661,133.5529129945823,"A scaffold tower has gone up about 400 m west-southwest of the water tower, standing 45 storeys."
+698,11029,obstructed,581.0094095295941,1375.684041522926,160.92551245184916,"A telecom tower has gone up about 300 m southwest of the north gate, standing 530 ft."
+699,11029,obstructed,840.8183284101385,366.2999121179638,164.3295982375643,"Heads up: chimney stack about 300 m north of the south gate, about 540 ft high."
+700,11029,obstructed,831.0118594782276,36.726991854896696,136.05151539472246,"There is now a scaffold tower right next to the south gate, roughly 45 storeys above the ground."
+701,11029,obstructed,137.54118873753552,475.51635154504925,137.35782464652587,"New building frame reported about 300 m north-northwest of the depot, height 450 ft."
+702,11029,obstructed,85.18567829881754,1496.4156769105716,128.69854483746312,"A lattice mast has gone up about 150 m northwest of the hangar, standing 43 storeys."
+703,11029,obstructed,150.56839695746208,289.0911335774675,130.2048295994998,"A crane has gone up about 100 m north-northwest of the depot, standing 430 ft."
+704,11029,obstructed,882.335827746529,41.06768291030125,153.28507325491694,"Heads up: crane about 100 m east of the south gate, about 153 metres high."
+705,11029,obstructed,735.8752492568062,1546.9982575246709,127.63019252546266,"There is now a lattice mast about 50 m west of the north gate, roughly 128 metres above the ground."
+706,11029,obstructed,885.3287926558629,1537.3817942412793,146.3831981461036,"New scaffold tower reported about 100 m east of the north gate, height 146 metres."
+707,11029,obstructed,1016.2328988605011,526.5139545848518,123.28232556688981,Crews erected a building frame about 350 m southeast of Central Square this morning; it is 400 ft tall.
+708,11029,none,582.3441136597554,789.0687175015577,0,"A small chimney stack was put up about 200 m west of Central Square, only 130 ft tall."
+709,11029,none,278.41010144995727,1125.1438901562287,0,Obstruction light out of service on the crane about 300 m south-southeast of the hangar.
+710,11029,none,995.1187164468445,184.3448791026052,0,Power outage affecting the area about 250 m northeast of the south gate.
+711,11029,none,1078.9805935846484,960.2401373866135,0,"A small telecom tower was put up about 300 m east-northeast of Central Square, only 140 ft tall."
+712,11029,none,34.97439514647489,1072.3289013569006,0,The warning light on the scaffold tower about 250 m north of the west yard has failed.
+713,11029,none,1474.132168499571,1367.1205492330703,0,Road closure about 100 m east-southeast of the water tower until further notice.
+714,11029,none,1106.9562005478488,769.388673336645,0,"A small telecom tower was put up about 300 m east of Central Square, only 120 ft tall."
+715,11029,none,1086.924276723755,1513.7122227115215,0,The warning light on the lattice mast about 300 m east of the north gate has failed.
+716,11029,none,1584.780471952938,189.46860473912093,0,Temporary event: crowd expected about 200 m east of the pumping station; no structures involved.
+717,11029,none,245.18207609149306,98.73023381074688,0,"New chimney stack about 100 m south-southeast of the depot, height 61 metres."
+718,11029,none,1003.3528148150809,972.4633417847148,0,Obstruction light out of service on the tower crane about 250 m northeast of Central Square.
+719,11029,none,141.65930645156698,939.3386654415445,0,GNSS interference reported about 150 m north-northeast of the west yard.

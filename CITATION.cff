@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article below."
+title: "Uncertainty-Aware Reliability Certification for Multi-Hop UAV Routing Over Outdated Channel Knowledge Maps: simulation code"
+license: MIT
+repository-code: "https://github.com/MeisamSharifiSani/CKM-Routing"
+authors:
+  - family-names: Sharifi Sani
+    given-names: Meisam
+  - family-names: Iranmanesh
+    given-names: Saeid
+  - family-names: Raad
+    given-names: Raad
+  - family-names: Tubbal
+    given-names: Faisel
+preferred-citation:
+  type: article
+  title: "Uncertainty-Aware Reliability Certification for Multi-Hop UAV Routing Over Outdated Channel Knowledge Maps"
+  authors:
+    - family-names: Sharifi Sani
+      given-names: Meisam
+    - family-names: Iranmanesh
+      given-names: Saeid
+    - family-names: Raad
+      given-names: Raad
+    - family-names: Tubbal
+      given-names: Faisel
+  status: submitted

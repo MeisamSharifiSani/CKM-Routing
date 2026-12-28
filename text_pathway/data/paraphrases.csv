@@ -1,0 +1,50 @@
+text,true_change,source_notice
+"a crane has gone up about 0.9 km northeast of JFK, standing about 250 ft.",obstructed,OBST CRANE (ASN 2023-AEA-2063-NRA) 403855N0734643W (0.5NM NE JFK) 261FT (250FT AGL) FLAGGED AND LGTD
+"a crane has gone up about 0.7 km north of JFK, standing about 70 metres.",obstructed,OBST CRANE (ASN 2023-AEA-2064-NRA) 403850N0734648W (0.4NM N JFK) 243FT (230FT AGL) FLAGGED AND LGTD
+"There is now a crane about 0.9 km north-northwest of JFK, roughly 250 feet above the ground.",obstructed,OBST CRANE (ASN 2023-AEA-2065-NRA) 403854N0734654W (0.5NM NNW JFK) 258FT (250FT AGL) FLAGGED AND LGTD
+"There is now a construction crane roughly 0.8 miles south-southwest of the SEA field, roughly 150 ft above the ground.",none,OBST CRANE (ASN 2024-ANM-3924-OE) 472619N1221920W (0.8NM SSW SEA) 485FT (150FT AGL) FLAGGED AND LGTD DLY
+"There is now a construction crane roughly 2.1 miles north-northeast of the BOS field, roughly 220 ft above the ground.",obstructed,OBST CRANE (ASN 2024-ANE-3514-OE) 422349N0705942W (2.1NM NNE BOS) 244FT (225FT AGL) FLAGGED AND LGTD
+"a flue stack has gone up just west of BOS, around 3.5 km out, standing about 500 ft.",obstructed,OBST STACK (ASN UNKNOWN) 422326N0710354W (1.9NM W BOS) 550FT (500FT AGL) NOT LGTD
+"Crew reports a construction crane just east of BOS, around 1.7 km out; looks around 170 feet tall.",none,OBST CRANE (ASN 2025-ANE-1566-NRA) 422137N0705914W (0.9NM E BOS) 186FT (170FT AGL) FLAGGED AND LGTD
+"There is now a construction crane just west of SFO, around 1.1 km out, roughly 340 ft above the ground.",obstructed,OBST CRANE (ASN 2025-AWP-4345-NRA) 373705N1222320W (0.6NM W SFO) 345FT (335FT AGL) FLAGGED AND LGTD
+"Be advised, a tall lifting rig was put up just west of SFO, around 1.3 km out. Height about 100 ft.",none,OBST CRANE (ASN 2025-AWP-3568-NRA) 373702N1222326W (0.7NM W SFO) 110FT (100FT AGL) FLAGGED
+"The warning light on the lattice tower just west of SFO, around 6.7 km out is not working.",none,OBST TOWER LGT (ASN 2024-AWP-16366-OE) 373701N1222708W (3.6NM W SFO) 818FT (220FT AGL) U/S
+"Be advised, a crane was put up roughly 0.4 miles east-northeast of the LAX field. Height about 15 storeys.",none,OBST CRANE (ASN 2025-AWP-4086-NRA) 335645N1182359W (0.4NM ENE LAX) 277FT (150FT AGL) FLAGGED AND LGTD
+"New obstruction just northeast of JFK, around 1.1 km out: a mobile crane, approximately 230 feet high.",obstructed,OBST CRANE (ASN 2023-AEA-2075-NRA) 403858N0734642W (0.6NM NE JFK) 240FT (230FT AGL) FLAGGED AND LGTD
+"Be advised, a mobile crane was put up about 0.2 km east-southeast of LAX. Height about 300 ft.",obstructed,OBST CRANE (ASN 2026-AWP-969-NRA) 335630N1182420W (0.1NM ESE LAX) 414FT (295FT AGL) FLAGGED AND LGTD MON-SAT
+"There is now a construction crane just east-southeast of LAX, around 0.2 km out, roughly 230 feet above the ground.",obstructed,OBST CRANE (ASN 2024-AWP-7607-NRA) 335632N1182425W (0.1NM ESE LAX) 351FT (231FT AGL) FLAGGED AND LGTD DLY
+The warning light on the tower about 8.5 km south of ORD is not working.,none,OBST TOWER LGT (ASR UNKNOWN) 415355.00N0875509.00W (4.6NM S ORD) 922FT (249FT AGL) U/S
+"a construction crane has gone up just northeast of JFK, around 1.1 km out, standing about 230 ft.",obstructed,OBST CRANE (ASN 2023-AEA-2076-NRA) 403857N0734641W (0.6NM NE JFK) 240FT (230FT AGL) FLAGGED AND LGTD
+Crew reports a tall lifting rig about 2.0 km southwest of SFO; looks around 75 metres tall.,obstructed,OBST CRANE (ASN 2026-AWP-16717-OE) 373618N1222345W (1.1NM SW SFO) 286FT (250FT AGL) FLAGGED AND LGTD
+"The warning light on the lattice tower just northwest of SFO, around 9.6 km out is not working.",none,OBST TOWER LGT (ASR 1010563) 374122.20N1222615.60W (5.2NM NW SFO) 1483.3FT (262.1FT AGL) U/S
+"The radio tower just northwest of SFO, around 9.8 km out is still there but its light has failed.",none,OBST TOWER LGT (ASR 1010562) 374123.40N1222617.20W (5.3NM NW SFO) 1476.7FT (259.8FT AGL) U/S
+The warning light on the radio tower about 9.4 km northwest of SFO is not working.,none,OBST TOWER LGT (ASR 1010565) 374116.80N1222610.90W (5.1NM NW SFO) 1487.2FT (261.2FT AGL) U/S
+"a tall lifting rig has gone up roughly 0.5 miles north-northwest of the JFK field, standing about 25 storeys.",obstructed,OBST CRANE (ASN 2023-AEA-2066-NRA) 403854N0734655W (0.5NM NNW JFK) 256FT (250FT AGL) FLAGGED AND LGTD
+"New obstruction roughly 2.2 miles west-northwest of the JFK field: a crane, approximately 80 feet high.",none,OBST CRANE (ASN 2026-AEA-5746-OE) 403855N0734934W (2.2NM WNW JFK) 81FT (81FT AGL) FLAGGED AND LGTD
+"Be advised, a mobile crane was put up just west-northwest of JFK, around 3.5 km out. Height about 40 metres.",none,OBST CRANE (ASN 2026-AEA-228-NRA) 403923N0734854W (1.9NM WNW JFK) 139FT (127FT AGL) FLAGGED AND LGTD
+"Be advised, a tall lifting rig was put up just north-northwest of JFK, around 2.6 km out. Height about 110 feet.",none,OBST CRANE (ASN 2025-AEA-5155-NRA) 403941N0734730W (1.4NM NNW JFK) 126FT (111FT AGL) FLAGGED AND LGTD
+"There is now a mobile crane about 0.6 km southwest of JFK, roughly 10 storeys above the ground.",none,OBST CRANE (ASN 2025-AEA-4297-NRA) 403811N0734703W (0.3NM SW JFK) 112FT (100FT AGL) FLAGGED AND LGTD
+Crew reports a tall lifting rig about 1.1 km north-northwest of JFK; looks around 70 feet tall.,none,OBST CRANE (ASN 2025-AEA-4239-NRA) 403858N0734654W (0.6NM NNW JFK) 81FT (70FT AGL) FLAGGED AND LGTD
+"Be advised, a construction crane was put up roughly 0.6 miles north of the JFK field. Height about 70 ft.",none,OBST CRANE (ASN 2025-AEA-4238-NRA) 403901N0734653W (0.6NM N JFK) 81FT (70FT AGL) FLAGGED AND LGTD
+Ground movement procedures have changed on the north side.,none,TWY KG BTN TWY A AND TWY B CLSD
+The runway will be closed overnight for resurfacing.,none,TWY L BTN TWY A AND TWY B CLSD
+Approach lighting is unserviceable this week.,none,TWY PB BTN HANGAR 12 RAMP AND TWY Q CLSD
+Approach lighting is unserviceable this week.,none,TWY LL COMMISSIONED BTN TWY A AND TWY B ASPH NOT LGTD
+Ground movement procedures have changed on the north side.,none,TWY LA BTN TERMINAL 1 RAMP AND TWY A CHANGED TO TWY A14 ASPH NOT LGTD
+The runway will be closed overnight for resurfacing.,none,TWY A14 BTN TWY A AND TWY B COMMISSIONED ASPH NOT LGTD
+Temporary flight restriction in place for an air display.,none,TWY LA BTN TWY A AND TWY B COMMISSIONED ASPH NOT LGTD
+Taxiway work continues near the apron; no change to structures.,none,TWY VV CLSD
+Temporary flight restriction in place for an air display.,none,TWY MA BTN TWY A AND TWY B CLSD
+A navigation aid is down for maintenance until further notice.,none,TWY VA BTN TERMINAL 7 RAMP AND TWY A CLSD
+Ground movement procedures have changed on the north side.,none,NAV ILS RWY 04R IM U/S
+Taxiway work continues near the apron; no change to structures.,none,NAV ILS RWY 22L IM U/S
+The runway will be closed overnight for resurfacing.,none,NAV ILS RWY 16C CAT II NA
+Approach lighting is unserviceable this week.,none,NAV ILS RWY 04R U/S
+A navigation aid is down for maintenance until further notice.,none,NAV ILS RWY 28L U/S
+Approach lighting is unserviceable this week.,none,NAV ILS RWY 27C IM U/S
+Temporary flight restriction in place for an air display.,none,Availability of RNAV Approaches at John F. Kennedy International Airport (JFK)
+Approach lighting is unserviceable this week.,none,"Climb and Descent Performance, Transponder Usage and Speed Adjustments"
+Ground movement procedures have changed on the north side.,none,Arrival Aircraft Operating Outside New York Class B Airspace
+A navigation aid is down for maintenance until further notice.,none,NRVNA or KENT Departure Procedures
+Taxiway work continues near the apron; no change to structures.,none,SEATTLE APPROACH CONTROL (S46) CONCURRENT OPERATIONS AT BOEING FIELD (KBFI) AND SEATTLE-TACOMA INTERNATIONAL AIRPORT (KSEA)
+A navigation aid is down for maintenance until further notice.,none,KBFI RWY14R Published Missed Approach Procedure

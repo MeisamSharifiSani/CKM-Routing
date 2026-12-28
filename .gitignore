@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+experiments/runs/
+earlier_simulator/route_calculus/logs/
+*.partial.npz
